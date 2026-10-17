@@ -1,0 +1,1603 @@
+fileFormatVersion: 2
+guid: 8650cca5bc3d5134a8e29979422148ae
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 8886493160820923017
+    second: TARO_ed2 3--_0
+  - first:
+      213: 6161464646473737216
+    second: TARO_ed2 3--_1
+  - first:
+      213: -7043162619529186306
+    second: TARO_ed2 3--_2
+  - first:
+      213: -5697931328495154663
+    second: TARO_ed2 3--_3
+  - first:
+      213: -861573325703171170
+    second: TARO_ed2 3--_4
+  - first:
+      213: -1680986629360665492
+    second: TARO_ed2 3--_5
+  - first:
+      213: -6995719807077810633
+    second: TARO_ed2 3--_6
+  - first:
+      213: 8287568269223933162
+    second: TARO_ed2 3--_7
+  - first:
+      213: -4338352603059515686
+    second: TARO_ed2 3--_8
+  - first:
+      213: -5053995701380225972
+    second: TARO_ed2 3--_9
+  - first:
+      213: -6514100294452844455
+    second: TARO_ed2 3--_10
+  - first:
+      213: 3964073008449676575
+    second: TARO_ed2 3--_11
+  - first:
+      213: -3377746983552651965
+    second: TARO_ed2 3--_12
+  - first:
+      213: -2802737146629374049
+    second: TARO_ed2 3--_13
+  - first:
+      213: -1143441153988262253
+    second: TARO_ed2 3--_14
+  - first:
+      213: -2812925351933773920
+    second: TARO_ed2 3--_15
+  - first:
+      213: 2314373961368233843
+    second: TARO_ed2 3--_16
+  - first:
+      213: -7126913043505480168
+    second: TARO_ed2 3--_17
+  - first:
+      213: 5754897574400952735
+    second: TARO_ed2 3--_18
+  - first:
+      213: 588513029416379731
+    second: TARO_ed2 3--_19
+  - first:
+      213: -8957223133075519217
+    second: TARO_ed2 3--_20
+  - first:
+      213: -2440787992056512407
+    second: TARO_ed2 3--_21
+  - first:
+      213: -710194417771233361
+    second: TARO_ed2 3--_22
+  - first:
+      213: 8430791329716714446
+    second: TARO_ed2 3--_23
+  - first:
+      213: -2333946624691663768
+    second: TARO_ed2 3--_24
+  - first:
+      213: -4210170960010139921
+    second: TARO_ed2 3--_25
+  - first:
+      213: 9193752156563264538
+    second: TARO_ed2 3--_26
+  - first:
+      213: -9034408958764282030
+    second: TARO_ed2 3--_27
+  - first:
+      213: 3519138487764904442
+    second: TARO_ed2 3--_28
+  - first:
+      213: 1179735123037759587
+    second: TARO_ed2 3--_29
+  - first:
+      213: 8117144380971193548
+    second: TARO_ed2 3--_30
+  - first:
+      213: -6039112932332876389
+    second: TARO_ed2 3--_31
+  - first:
+      213: 7926631085257621007
+    second: TARO_ed2 3--_32
+  - first:
+      213: 4191333550875055102
+    second: TARO_ed2 3--_33
+  - first:
+      213: 6236828817544713710
+    second: TARO_ed2 3--_34
+  - first:
+      213: 8167844533644136649
+    second: TARO_ed2 3--_35
+  - first:
+      213: -5044756274318316477
+    second: TARO_ed2 3--_36
+  - first:
+      213: 6253443437676038338
+    second: TARO_ed2 3--_37
+  - first:
+      213: -2844633196680577516
+    second: TARO_ed2 3--_38
+  - first:
+      213: 217145725291636465
+    second: TARO_ed2 3--_39
+  - first:
+      213: 4654605404309594205
+    second: TARO_ed2 3--_40
+  - first:
+      213: 5464072154126086281
+    second: TARO_ed2 3--_41
+  - first:
+      213: -4887203652906925664
+    second: TARO_ed2 3--_42
+  - first:
+      213: 5008513833865132162
+    second: TARO_ed2 3--_43
+  - first:
+      213: -5575329172297633281
+    second: TARO_ed2 3--_44
+  - first:
+      213: -2573418527578719845
+    second: TARO_ed2 3--_45
+  - first:
+      213: -1232697479458483824
+    second: TARO_ed2 3--_46
+  - first:
+      213: 1122171166222706736
+    second: TARO_ed2 3--_47
+  - first:
+      213: 3411911907411930318
+    second: TARO_ed2 3--_48
+  - first:
+      213: -696219715647155868
+    second: TARO_ed2 3--_49
+  - first:
+      213: 3452868632884321395
+    second: TARO_ed2 3--_50
+  - first:
+      213: -3972212961223357991
+    second: TARO_ed2 3--_51
+  - first:
+      213: -1020847952912593805
+    second: TARO_ed2 3--_52
+  - first:
+      213: 3176567886773757097
+    second: TARO_ed2 3--_53
+  - first:
+      213: 2743611828550203556
+    second: TARO_ed2 3--_54
+  - first:
+      213: -5386006693359125464
+    second: TARO_ed2 3--_55
+  - first:
+      213: -2789514151703492066
+    second: TARO_ed2 3--_56
+  - first:
+      213: -2956391739116546833
+    second: TARO_ed2 3--_57
+  - first:
+      213: 6044311669152858377
+    second: TARO_ed2 3--_58
+  - first:
+      213: -9030634464493332789
+    second: TARO_ed2 3--_59
+  - first:
+      213: 4668454635506159652
+    second: TARO_ed2 3--_60
+  - first:
+      213: 2965395444661626703
+    second: TARO_ed2 3--_61
+  - first:
+      213: 4745907960667369374
+    second: TARO_ed2 3--_62
+  - first:
+      213: 5226799793225208355
+    second: TARO_ed2 3--_63
+  - first:
+      213: -259396945560960169
+    second: TARO_ed2 3--_64
+  - first:
+      213: 1241042540983011021
+    second: TARO_ed2 3--_65
+  - first:
+      213: 1825752380949448287
+    second: TARO_ed2 3--_66
+  - first:
+      213: -3527624124069659759
+    second: TARO_ed2 3--_67
+  - first:
+      213: -3954758314970338244
+    second: TARO_ed2 3--_68
+  - first:
+      213: -6256318755694858093
+    second: TARO_ed2 3--_69
+  - first:
+      213: 5470236914777841174
+    second: TARO_ed2 3--_70
+  - first:
+      213: -2901625744169217718
+    second: TARO_ed2 3--_71
+  - first:
+      213: 822415987591629538
+    second: TARO_ed2 3--_72
+  - first:
+      213: -1682858721284281280
+    second: TARO_ed2 3--_73
+  - first:
+      213: -304377260255407290
+    second: TARO_ed2 3--_74
+  - first:
+      213: -4224442388852185423
+    second: TARO_ed2 3--_75
+  - first:
+      213: 5623888630927701638
+    second: TARO_ed2 3--_76
+  - first:
+      213: -6768579858842650268
+    second: TARO_ed2 3--_77
+  - first:
+      213: 4584358475834875916
+    second: TARO_ed2 3--_78
+  - first:
+      213: 1689759888884976083
+    second: TARO_ed2 3--_79
+  - first:
+      213: -4734987494529424328
+    second: TARO_ed2 3--_80
+  - first:
+      213: -3544862788227807024
+    second: TARO_ed2 3--_81
+  - first:
+      213: 9131131026836609802
+    second: TARO_ed2 3--_82
+  - first:
+      213: 545156374921753804
+    second: TARO_ed2 3--_83
+  - first:
+      213: -5218320083573910570
+    second: TARO_ed2 3--_84
+  - first:
+      213: 4608497665269466856
+    second: TARO_ed2 3--_85
+  - first:
+      213: -6468182351142276587
+    second: TARO_ed2 3--_86
+  - first:
+      213: 6063181820236488671
+    second: TARO_ed2 3--_87
+  - first:
+      213: 3522040334131942676
+    second: TARO_ed2 3--_88
+  - first:
+      213: -2288875788502604082
+    second: TARO_ed2 3--_89
+  - first:
+      213: -6788527165189678127
+    second: TARO_ed2 3--_90
+  - first:
+      213: -3592155998404281675
+    second: TARO_ed2 3--_91
+  - first:
+      213: -5047632322182580527
+    second: TARO_ed2 3--_92
+  - first:
+      213: -3093405285914721814
+    second: TARO_ed2 3--_93
+  - first:
+      213: -3478037977730535530
+    second: TARO_ed2 3--_94
+  - first:
+      213: 1356793216176564866
+    second: TARO_ed2 3--_95
+  - first:
+      213: 8580304565630395116
+    second: TARO_ed2 3--_96
+  - first:
+      213: -6172132417264560819
+    second: TARO_ed2 3--_97
+  - first:
+      213: -8406300386933282121
+    second: TARO_ed2 3--_98
+  - first:
+      213: -2835579956264353279
+    second: TARO_ed2 3--_99
+  - first:
+      213: 3673421591090065311
+    second: TARO_ed2 3--_100
+  - first:
+      213: -8485116082818381119
+    second: TARO_ed2 3--_101
+  - first:
+      213: -5156803959618769159
+    second: TARO_ed2 3--_102
+  - first:
+      213: -4865138487624733973
+    second: TARO_ed2 3--_103
+  - first:
+      213: 8933926317037950285
+    second: TARO_ed2 3--_104
+  - first:
+      213: -8071295636769678320
+    second: TARO_ed2 3--_105
+  - first:
+      213: 4331090046325973768
+    second: TARO_ed2 3--_106
+  - first:
+      213: -5786462526187361256
+    second: TARO_ed2 3--_107
+  - first:
+      213: -6090529949463995001
+    second: TARO_ed2 3--_108
+  - first:
+      213: 5381705014748597079
+    second: TARO_ed2 3--_109
+  - first:
+      213: -6017140548947806311
+    second: TARO_ed2 3--_110
+  - first:
+      213: -8141666924109548245
+    second: TARO_ed2 3--_111
+  - first:
+      213: -3781299277842484179
+    second: TARO_ed2 3--_112
+  - first:
+      213: 9115093293919771110
+    second: TARO_ed2 3--_113
+  - first:
+      213: 8089812594588641648
+    second: TARO_ed2 3--_114
+  - first:
+      213: 4287074683040796219
+    second: TARO_ed2 3--_115
+  - first:
+      213: -6839914994787773690
+    second: TARO_ed2 3--_116
+  - first:
+      213: 1573928193407657867
+    second: TARO_ed2 3--_117
+  - first:
+      213: -5204935326332003323
+    second: TARO_ed2 3--_118
+  - first:
+      213: 2904201252120501335
+    second: TARO_ed2 3--_119
+  - first:
+      213: -7157771696941298542
+    second: TARO_ed2 3--_120
+  - first:
+      213: -6731203352875649391
+    second: TARO_ed2 3--_121
+  - first:
+      213: -3520684660527346420
+    second: TARO_ed2 3--_122
+  - first:
+      213: 1327814686345306474
+    second: TARO_ed2 3--_123
+  - first:
+      213: -1527486168053372727
+    second: TARO_ed2 3--_124
+  - first:
+      213: 8330416163660908262
+    second: TARO_ed2 3--_125
+  - first:
+      213: -1246036066739687189
+    second: TARO_ed2 3--_126
+  - first:
+      213: 1830089685827157620
+    second: TARO_ed2 3--_127
+  - first:
+      213: 1222780012656487674
+    second: TARO_ed2 3--_128
+  - first:
+      213: -2794525564290122866
+    second: TARO_ed2 3--_129
+  - first:
+      213: 6230795986847706378
+    second: TARO_ed2 3--_130
+  - first:
+      213: -5051439758614452021
+    second: TARO_ed2 3--_131
+  - first:
+      213: 2928379129726258606
+    second: TARO_ed2 3--_132
+  - first:
+      213: 6419448399254834941
+    second: TARO_ed2 3--_133
+  - first:
+      213: 7613845366222012069
+    second: TARO_ed2 3--_134
+  - first:
+      213: 4563337625896762271
+    second: TARO_ed2 3--_135
+  - first:
+      213: -9118914425295453895
+    second: TARO_ed2 3--_136
+  - first:
+      213: 2849270605999230215
+    second: TARO_ed2 3--_137
+  - first:
+      213: -6736000199838058064
+    second: TARO_ed2 3--_138
+  - first:
+      213: -8672368565886659723
+    second: TARO_ed2 3--_139
+  - first:
+      213: 7181385327004274086
+    second: TARO_ed2 3--_140
+  - first:
+      213: -2894162224753684144
+    second: TARO_ed2 3--_141
+  - first:
+      213: -4244005431473341856
+    second: TARO_ed2 3--_142
+  - first:
+      213: 6211514961913447351
+    second: TARO_ed2 3--_143
+  - first:
+      213: -5767390863916007322
+    second: TARO_ed2 3--_144
+  - first:
+      213: 5508951457342405656
+    second: TARO_ed2 3--_145
+  - first:
+      213: 3580799916668566564
+    second: TARO_ed2 3--_146
+  - first:
+      213: 8818782479884633031
+    second: TARO_ed2 3--_147
+  - first:
+      213: 4423663885660921185
+    second: TARO_ed2 3--_148
+  - first:
+      213: -3874164475028864004
+    second: TARO_ed2 3--_149
+  - first:
+      213: -6759755111215547316
+    second: TARO_ed2 3--_150
+  - first:
+      213: -3432057572294061208
+    second: TARO_ed2 3--_151
+  - first:
+      213: -1137894508542271881
+    second: TARO_ed2 3--_152
+  - first:
+      213: 6102727982700325010
+    second: TARO_ed2 3--_153
+  - first:
+      213: 3879912030040611673
+    second: TARO_ed2 3--_154
+  - first:
+      213: -9133759375576059645
+    second: TARO_ed2 3--_155
+  - first:
+      213: 6845244036386426384
+    second: TARO_ed2 3--_156
+  - first:
+      213: -6412216443073834146
+    second: TARO_ed2 3--_157
+  - first:
+      213: -5844537367640594395
+    second: TARO_ed2 3--_158
+  - first:
+      213: 7189498260794140210
+    second: TARO_ed2 3--_159
+  - first:
+      213: 8928279683336218040
+    second: TARO_ed2 3--_160
+  - first:
+      213: 838717068497031326
+    second: TARO_ed2 3--_161
+  - first:
+      213: 83372071566354535
+    second: TARO_ed2 3--_162
+  - first:
+      213: 1326776054223208920
+    second: TARO_ed2 3--_163
+  - first:
+      213: -8093371196583585117
+    second: TARO_ed2 3--_164
+  - first:
+      213: -6903263333818469686
+    second: TARO_ed2 3--_165
+  - first:
+      213: -5974321058620114771
+    second: TARO_ed2 3--_166
+  - first:
+      213: 2045741085793121062
+    second: TARO_ed2 3--_167
+  - first:
+      213: 5666444716421321227
+    second: TARO_ed2 3--_168
+  - first:
+      213: -2000065018486839397
+    second: TARO_ed2 3--_169
+  - first:
+      213: -3101225357169478168
+    second: TARO_ed2 3--_170
+  - first:
+      213: 5617192424668640884
+    second: TARO_ed2 3--_171
+  - first:
+      213: -7363376438619935093
+    second: TARO_ed2 3--_172
+  - first:
+      213: 1071447164495149238
+    second: TARO_ed2 3--_173
+  - first:
+      213: 3418138085357292387
+    second: TARO_ed2 3--_174
+  - first:
+      213: -6187376729270523810
+    second: TARO_ed2 3--_175
+  - first:
+      213: -237024581562736096
+    second: TARO_ed2 3--_176
+  - first:
+      213: 7446494190141789994
+    second: TARO_ed2 3--_177
+  - first:
+      213: -3805789024084260988
+    second: TARO_ed2 3--_178
+  - first:
+      213: -6303417727519643034
+    second: TARO_ed2 3--_179
+  - first:
+      213: 630154809407217373
+    second: TARO_ed2 3--_180
+  - first:
+      213: 5846640744891318228
+    second: TARO_ed2 3--_181
+  - first:
+      213: -7074216515672279352
+    second: TARO_ed2 3--_182
+  - first:
+      213: -7201320684358243979
+    second: TARO_ed2 3--_183
+  - first:
+      213: 4535041212589104479
+    second: TARO_ed2 3--_184
+  - first:
+      213: 893167302745445598
+    second: TARO_ed2 3--_185
+  - first:
+      213: 5232740035950639927
+    second: TARO_ed2 3--_186
+  - first:
+      213: -5284295223260024172
+    second: TARO_ed2 3--_187
+  - first:
+      213: 7716597920967289277
+    second: TARO_ed2 3--_188
+  - first:
+      213: -3603780046347612566
+    second: TARO_ed2 3--_189
+  - first:
+      213: 7399147739289403123
+    second: TARO_ed2 3--_190
+  - first:
+      213: 1286105337878771144
+    second: TARO_ed2 3--_191
+  - first:
+      213: -3377946160605723386
+    second: TARO_ed2 3--_192
+  - first:
+      213: 3816366320309113763
+    second: TARO_ed2 3--_193
+  - first:
+      213: -2647586087084685685
+    second: TARO_ed2 3--_194
+  - first:
+      213: -5387119055692301044
+    second: TARO_ed2 3--_195
+  - first:
+      213: -4658630672096656679
+    second: TARO_ed2 3--_196
+  - first:
+      213: -8242498854300533328
+    second: TARO_ed2 3--_197
+  - first:
+      213: 3246729184842209072
+    second: TARO_ed2 3--_198
+  - first:
+      213: -6756793827431593965
+    second: TARO_ed2 3--_199
+  - first:
+      213: -5767548882868485954
+    second: TARO_ed2 3--_200
+  - first:
+      213: 7679859691409810668
+    second: TARO_ed2 3--_201
+  - first:
+      213: -8735431969948328973
+    second: TARO_ed2 3--_202
+  - first:
+      213: -9057947319750739530
+    second: TARO_ed2 3--_203
+  - first:
+      213: -7142291108038597387
+    second: TARO_ed2 3--_204
+  - first:
+      213: -4596994209119470131
+    second: TARO_ed2 3--_205
+  - first:
+      213: 7681896665365488758
+    second: TARO_ed2 3--_206
+  - first:
+      213: -8955542446653643849
+    second: TARO_ed2 3--_207
+  - first:
+      213: -1642376879860485527
+    second: TARO_ed2 3--_208
+  - first:
+      213: 5366013492252711777
+    second: TARO_ed2 3--_209
+  - first:
+      213: -4817617718959887392
+    second: TARO_ed2 3--_210
+  - first:
+      213: -2464950775785185492
+    second: TARO_ed2 3--_211
+  - first:
+      213: -4554934223444730278
+    second: TARO_ed2 3--_212
+  - first:
+      213: 4259702478574510796
+    second: TARO_ed2 3--_213
+  - first:
+      213: 4521222122288081526
+    second: TARO_ed2 3--_214
+  - first:
+      213: 7715313622432705023
+    second: TARO_ed2 3--_215
+  - first:
+      213: 6653312642758783225
+    second: TARO_ed2 3--_216
+  - first:
+      213: -4865869471391724019
+    second: TARO_ed2 3--_217
+  - first:
+      213: -3284554646781846409
+    second: TARO_ed2 3--_218
+  - first:
+      213: -6971534693289571132
+    second: TARO_ed2 3--_219
+  - first:
+      213: -4531919548297855624
+    second: TARO_ed2 3--_220
+  - first:
+      213: 3543395934218245002
+    second: TARO_ed2 3--_221
+  - first:
+      213: -8390707100446471292
+    second: TARO_ed2 3--_222
+  - first:
+      213: -6490629054711384091
+    second: TARO_ed2 3--_223
+  - first:
+      213: -377656206019118003
+    second: TARO_ed2 3--_224
+  - first:
+      213: -7895976124590339404
+    second: TARO_ed2 3--_225
+  - first:
+      213: -4659795582693222921
+    second: TARO_ed2 3--_226
+  - first:
+      213: -5399438333277497282
+    second: TARO_ed2 3--_227
+  - first:
+      213: 8826964345322181137
+    second: TARO_ed2 3--_228
+  - first:
+      213: 1445659416790767498
+    second: TARO_ed2 3--_229
+  - first:
+      213: -4114645106022748765
+    second: TARO_ed2 3--_230
+  - first:
+      213: -70218459259397588
+    second: TARO_ed2 3--_231
+  - first:
+      213: 2673379793568623393
+    second: TARO_ed2 3--_232
+  - first:
+      213: 2546027621377280425
+    second: TARO_ed2 3--_233
+  - first:
+      213: -9022565913802468409
+    second: TARO_ed2 3--_234
+  - first:
+      213: 6438481330977024399
+    second: TARO_ed2 3--_235
+  - first:
+      213: -6229839830049884841
+    second: TARO_ed2 3--_236
+  - first:
+      213: 6090691311312476462
+    second: TARO_ed2 3--_237
+  - first:
+      213: -5079889573345024994
+    second: TARO_ed2 3--_238
+  - first:
+      213: -6631849619204479505
+    second: TARO_ed2 3--_239
+  - first:
+      213: 3351640584739331893
+    second: TARO_ed2 3--_240
+  - first:
+      213: 8674079077497039892
+    second: TARO_ed2 3--_241
+  - first:
+      213: -8978847160682940865
+    second: TARO_ed2 3--_242
+  - first:
+      213: -5037716156951516825
+    second: TARO_ed2 3--_243
+  - first:
+      213: 3048523123435223760
+    second: TARO_ed2 3--_244
+  - first:
+      213: 7008781851239856041
+    second: TARO_ed2 3--_245
+  - first:
+      213: -1741593443124574136
+    second: TARO_ed2 3--_246
+  - first:
+      213: -4005841743209081327
+    second: TARO_ed2 3--_247
+  - first:
+      213: 4900763636975217340
+    second: TARO_ed2 3--_248
+  - first:
+      213: 7464402071504693798
+    second: TARO_ed2 3--_249
+  - first:
+      213: 49940896559198917
+    second: TARO_ed2 3--_250
+  - first:
+      213: 3129591654501495610
+    second: TARO_ed2 3--_251
+  - first:
+      213: 7846119365216182891
+    second: TARO_ed2 3--_252
+  - first:
+      213: -1498455512540971376
+    second: TARO_ed2 3--_253
+  - first:
+      213: -4672077981588527293
+    second: TARO_ed2 3--_254
+  - first:
+      213: -3631250925763610405
+    second: TARO_ed2 3--_255
+  - first:
+      213: -6746997479704475544
+    second: TARO_ed2 3--_256
+  - first:
+      213: -2070607327092237700
+    second: TARO_ed2 3--_257
+  - first:
+      213: -2818129933334252878
+    second: TARO_ed2 3--_258
+  - first:
+      213: -1375273913575970266
+    second: TARO_ed2 3--_259
+  - first:
+      213: -8953841294479308458
+    second: TARO_ed2 3--_260
+  - first:
+      213: -6574741282552011262
+    second: TARO_ed2 3--_261
+  - first:
+      213: 1481390558097811397
+    second: TARO_ed2 3--_262
+  - first:
+      213: -4545004711313176655
+    second: TARO_ed2 3--_263
+  - first:
+      213: 455337937344896494
+    second: TARO_ed2 3--_264
+  - first:
+      213: -2794303387555127094
+    second: TARO_ed2 3--_265
+  - first:
+      213: -1367112335448459874
+    second: TARO_ed2 3--_266
+  - first:
+      213: 1708688298540968705
+    second: TARO_ed2 3--_267
+  - first:
+      213: -2081371494453725080
+    second: TARO_ed2 3--_268
+  - first:
+      213: 3232847130900318718
+    second: TARO_ed2 3--_269
+  - first:
+      213: -8861261134683671308
+    second: TARO_ed2 3--_270
+  - first:
+      213: 6512283347565005233
+    second: TARO_ed2 3--_271
+  - first:
+      213: 5420682292907594269
+    second: TARO_ed2 3--_272
+  - first:
+      213: 4661766445870074117
+    second: TARO_ed2 3--_273
+  - first:
+      213: -3357760716203392054
+    second: TARO_ed2 3--_274
+  - first:
+      213: 3139812746422466246
+    second: TARO_ed2 3--_275
+  - first:
+      213: 8350117681820584999
+    second: TARO_ed2 3--_276
+  - first:
+      213: -345413297350132289
+    second: TARO_ed2 3--_277
+  - first:
+      213: 1013101625428351952
+    second: TARO_ed2 3--_278
+  - first:
+      213: 5248986137843119021
+    second: TARO_ed2 3--_279
+  - first:
+      213: 7740495709467102992
+    second: TARO_ed2 3--_280
+  - first:
+      213: -8766468287745618944
+    second: TARO_ed2 3--_281
+  - first:
+      213: 4277957430309602529
+    second: TARO_ed2 3--_282
+  - first:
+      213: 985899171996517171
+    second: TARO_ed2 3--_283
+  - first:
+      213: 7111354797482371296
+    second: TARO_ed2 3--_284
+  - first:
+      213: 4562095420163455840
+    second: TARO_ed2 3--_285
+  - first:
+      213: 5841772605418908197
+    second: TARO_ed2 3--_286
+  - first:
+      213: 8082187578393935292
+    second: TARO_ed2 3--_287
+  - first:
+      213: 3676944911603932623
+    second: TARO_ed2 3--_288
+  - first:
+      213: 8257745588101167516
+    second: TARO_ed2 3--_289
+  - first:
+      213: 7566109749663317049
+    second: TARO_ed2 3--_290
+  - first:
+      213: 5747948293931714487
+    second: TARO_ed2 3--_291
+  - first:
+      213: 6467053820134459124
+    second: TARO_ed2 3--_292
+  - first:
+      213: -3270682467947393824
+    second: TARO_ed2 3--_293
+  - first:
+      213: 6463997349750468691
+    second: TARO_ed2 3--_294
+  - first:
+      213: -2455171333772509070
+    second: TARO_ed2 3--_295
+  - first:
+      213: 1317734559722152174
+    second: TARO_ed2 3--_296
+  - first:
+      213: -3732828334617333099
+    second: TARO_ed2 3--_297
+  - first:
+      213: -8627452181875174299
+    second: TARO_ed2 3--_298
+  - first:
+      213: 5122219237191376340
+    second: TARO_ed2 3--_299
+  - first:
+      213: -1245870332205017692
+    second: TARO_ed2 3--_300
+  - first:
+      213: 1672682880958225674
+    second: TARO_ed2 3--_301
+  - first:
+      213: -2651617692918711713
+    second: TARO_ed2 3--_302
+  - first:
+      213: -6686528809137800360
+    second: TARO_ed2 3--_303
+  - first:
+      213: -3331676768489799681
+    second: TARO_ed2 3--_304
+  - first:
+      213: 2599643192307459956
+    second: TARO_ed2 3--_305
+  - first:
+      213: -3066975711964764152
+    second: TARO_ed2 3--_306
+  - first:
+      213: 2929532733171036
+    second: TARO_ed2 3--_307
+  - first:
+      213: -1136107225148352755
+    second: TARO_ed2 3--_308
+  - first:
+      213: 3449653532245856180
+    second: TARO_ed2 3--_309
+  - first:
+      213: -4385736695447483218
+    second: TARO_ed2 3--_310
+  - first:
+      213: -8329824155595448508
+    second: TARO_ed2 3--_311
+  - first:
+      213: -6775671517099729263
+    second: TARO_ed2 3--_312
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 8192
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WindowsStoreApps
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: TARO_0
+      rect:
+        serializedVersion: 2
+        x: 1094
+        y: 6591
+        width: 220
+        height: 300
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 78ab1914af0292a46a5cfe91c33a5818
+      internalID: 734572851
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TARO_1
+      rect:
+        serializedVersion: 2
+        x: 1090
+        y: 6116
+        width: 220
+        height: 300
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 378c311fc4dada247b2f8ab1d098366c
+      internalID: -109396897
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TARO_2
+      rect:
+        serializedVersion: 2
+        x: 1100
+        y: 5635
+        width: 220
+        height: 300
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: de1bb18e51431ec4c9c9e1fccafe2a7f
+      internalID: 1027582195
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TARO_3
+      rect:
+        serializedVersion: 2
+        x: 1116
+        y: 5134
+        width: 220
+        height: 300
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 948674b4f4edc4a4fb45459b3f1f52dc
+      internalID: -1331323744
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TARO_4
+      rect:
+        serializedVersion: 2
+        x: 2187
+        y: 5161
+        width: 220
+        height: 300
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cb6a2bfbfab47b74f8591e64391e063c
+      internalID: -659582648
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TARO_5
+      rect:
+        serializedVersion: 2
+        x: 2184
+        y: 5629
+        width: 220
+        height: 300
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cf69964cb1ff70c43b2e5ba6b3e3a3bc
+      internalID: -625787003
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TARO_6
+      rect:
+        serializedVersion: 2
+        x: 2198
+        y: 6155
+        width: 220
+        height: 300
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6d317ccde33518745a7b12688585bee2
+      internalID: 1718501953
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TARO_7
+      rect:
+        serializedVersion: 2
+        x: 2205
+        y: 6622
+        width: 220
+        height: 300
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e407b205916a7504e8b038807056314a
+      internalID: -1526450250
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TARO_8
+      rect:
+        serializedVersion: 2
+        x: 2176
+        y: 4693
+        width: 220
+        height: 300
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ea2e9e1dfd3ef884088eed7b110d463f
+      internalID: 897861997
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TARO_9
+      rect:
+        serializedVersion: 2
+        x: 1119
+        y: 4694
+        width: 220
+        height: 300
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 457a895f4297f604cac18089e510ac19
+      internalID: -188047031
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TARO_10
+      rect:
+        serializedVersion: 2
+        x: 1125
+        y: 4213
+        width: 220
+        height: 300
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bc6b7f50e7540194592932d4b35d58ca
+      internalID: 1667864229
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TARO_11
+      rect:
+        serializedVersion: 2
+        x: 2176
+        y: 4216
+        width: 220
+        height: 300
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8aae592214321ba41905dc85f02b2299
+      internalID: 2057630465
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TARO_12
+      rect:
+        serializedVersion: 2
+        x: 2169
+        y: 3735
+        width: 220
+        height: 300
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5b044a1ac3849044e8d9f8d3b9062daf
+      internalID: 1376265150
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TARO_13
+      rect:
+        serializedVersion: 2
+        x: 1182
+        y: 3697
+        width: 220
+        height: 300
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 50d5e6463665c494eb7f9115ea6dcaf3
+      internalID: 1978741786
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TARO_14
+      rect:
+        serializedVersion: 2
+        x: 1169
+        y: 3209
+        width: 220
+        height: 300
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ca1e8d85382a69449b2cb97d403e4713
+      internalID: 424729734
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TARO_15
+      rect:
+        serializedVersion: 2
+        x: 2153
+        y: 3200
+        width: 220
+        height: 300
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c6f43abb9476a0b498761abc084d30ed
+      internalID: -1979736616
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TARO_16
+      rect:
+        serializedVersion: 2
+        x: 1105
+        y: 2719
+        width: 220
+        height: 300
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 28f361bb2d02efe44b677d6bfd24d2ae
+      internalID: -1353812301
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TARO_17
+      rect:
+        serializedVersion: 2
+        x: 1094
+        y: 2275
+        width: 220
+        height: 300
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 68130483a9b8e6f4cb2874b136cd6533
+      internalID: 667045883
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TARO_18
+      rect:
+        serializedVersion: 2
+        x: 1094
+        y: 1801
+        width: 220
+        height: 300
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 24f026e432859a84fa05093bfff06485
+      internalID: 2101483645
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TARO_19
+      rect:
+        serializedVersion: 2
+        x: 1084
+        y: 1268
+        width: 220
+        height: 300
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 21ab02268119e004b86e82cb8f2fa5a0
+      internalID: -1152377163
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TARO_20
+      rect:
+        serializedVersion: 2
+        x: 1085
+        y: 774
+        width: 220
+        height: 300
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d7cca7b1569be4a4ca026f707b50e9c5
+      internalID: 1443305751
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TARO_21
+      rect:
+        serializedVersion: 2
+        x: 1089
+        y: 311
+        width: 220
+        height: 300
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a8192895d3da5034dbbaa1d9767a7429
+      internalID: -1528015151
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 71db1cf30a704cd4fbfd339b81f6b440
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries:
+      - key: SpriteEditor.SliceSettings
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":1.0,"y":1.0},"gridSpriteSize":{"x":640.0,"y":6400.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.5},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":0,"pivotUnitMode":0,"slicingType":1,"keepEmptyRects":false,"isAlternate":false}'
+    nameFileIdTable:
+      TARO_0: 734572851
+      TARO_1: -109396897
+      TARO_10: 1667864229
+      TARO_11: 2057630465
+      TARO_12: 1376265150
+      TARO_13: 1978741786
+      TARO_14: 424729734
+      TARO_15: -1979736616
+      TARO_16: -1353812301
+      TARO_17: 667045883
+      TARO_18: 2101483645
+      TARO_19: -1152377163
+      TARO_2: 1027582195
+      TARO_20: 1443305751
+      TARO_21: -1528015151
+      TARO_3: -1331323744
+      TARO_4: -659582648
+      TARO_5: -625787003
+      TARO_6: 1718501953
+      TARO_7: -1526450250
+      TARO_8: 897861997
+      TARO_9: -188047031
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

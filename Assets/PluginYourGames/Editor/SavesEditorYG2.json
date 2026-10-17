@@ -7,11 +7,11 @@
         false,
         false
     ],
-    "idSave": 1025,
-    "GoldCoins": 2150000,
-    "tilesID": "ClassicTiles",
-    "deskID": "TheCube",
-    "Difficulty": 4,
+    "idSave": 1044,
+    "GoldCoins": 1000000,
+    "tilesID": "Gems",
+    "deskID": "Wall",
+    "Difficulty": 1,
     "GameMode": 0,
     "GoldMedals": 0,
     "SilverMedals": 0,
@@ -67,6 +67,10 @@
         },
         {
             "ID": "TheCube",
+            "medalCount": 2
+        },
+        {
+            "ID": "Wall",
             "medalCount": 2
         }
     ]

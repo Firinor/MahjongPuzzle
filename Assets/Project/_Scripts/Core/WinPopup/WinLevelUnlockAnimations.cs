@@ -41,6 +41,7 @@ public class WinLevelUnlockAnimations : MonoBehaviour
     private UnlockView unlockView;
     [SerializeField]
     private WinFlashlight[] flashlights;
+    public Texture2D tile;
     
     //private ProgressData player;
     private int startGold;
@@ -231,7 +232,8 @@ public class WinLevelUnlockAnimations : MonoBehaviour
     private void NextLevel()
     {
         SoundManager.Instance.PlayLevel();
-        levelRewards.Add(unlocks.Sprites[playerLevelIndex]);
+        //Desk2
+        //levelRewards.Add(DeskRenderer.GetLevelRender((tile)unlocks.Sprites[playerLevelIndex]));
         playerLevelIndex++;
         sliderZoomAnimation.Play();
         SlidersByLevel();

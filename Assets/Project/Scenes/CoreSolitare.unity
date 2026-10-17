@@ -8977,6 +8977,7 @@ MonoBehaviour:
   - {fileID: 11400000, guid: 28892666ee67767478c5a9e4d4199aba, type: 2}
   - {fileID: 11400000, guid: 8da1b72d87facf940ac0a68706cbcd1e, type: 2}
   - {fileID: 11400000, guid: cbed5216bfc2a474bb35a515dcf8de26, type: 2}
+  - {fileID: 11400000, guid: 59d565ea04cc2ea4aa5b39948d73fcf5, type: 2}
   - {fileID: 11400000, guid: 898d92cc49e897341810d33621fd1105, type: 2}
   settings: {fileID: 1575189758}
   pool: {fileID: 171712896}
@@ -10044,6 +10045,7 @@ MonoBehaviour:
   flashlights:
   - {fileID: 1767099954}
   - {fileID: 830550865}
+  tile: {fileID: 0}
 --- !u!114 &1536897801
 MonoBehaviour:
   m_ObjectHideFlags: 0

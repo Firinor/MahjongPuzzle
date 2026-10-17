@@ -14,17 +14,21 @@ public class DeskToggle : MonoBehaviour
     public Button Button;
     public Image Checkmark;
     public GameObject UnlockButton;
+    
+    public Texture2D tile;
 
     public void Unlock(LevelStruct level)
     {
         ImageBackground.enabled = level.IsUnlocked;
         ID = level.ID;
         Image.enabled = level.IsUnlocked;
-        Image.sprite = level.Sprite;
+        Image.sprite = DeskRenderer.GetLevelRender(level.Desk, tile);
         Medal1.enabled = level.MedalsCount > 0;
         Medal2.enabled = level.MedalsCount > 1;
         UnlockCostText.text = level.UnlockCost.ToString();
         UnlockCostImage.sprite = level.CurrencySprite;
         UnlockButton.SetActive(!level.IsUnlocked);
     }
+    
+    
 }

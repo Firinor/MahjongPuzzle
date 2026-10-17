@@ -2087,7 +2087,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 2916819536027496575, guid: 35cd561351a27f14e967556f0e99180b, type: 3}
       propertyPath: m_fontSize
-      value: 14.95
+      value: 13.1
       objectReference: {fileID: 0}
     - target: {fileID: 4094400258102862114, guid: 35cd561351a27f14e967556f0e99180b, type: 3}
       propertyPath: m_Sprite
@@ -2695,6 +2695,9 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::PlayerProgressUnlockManager
   playerCoins: {fileID: 216322953}
   playerMedals: {fileID: 1108565828}
+  DefaultDesks:
+  - {fileID: 11400000, guid: d1e754834059be94396498bf51de0e56, type: 2}
+  - {fileID: 11400000, guid: 194a81e12980ace4da82806502e3a492, type: 2}
   unlocks: {fileID: 11400000, guid: dd449b549beae0e468c4de99e1269b31, type: 2}
   tiles:
   - {fileID: 1508341687}
@@ -2713,23 +2716,6 @@ MonoBehaviour:
   - {fileID: 1266735514}
   - {fileID: 934076480}
   - {fileID: 1178387374}
-  deskSprites:
-  - {fileID: 21300000, guid: 7afb55aeb286fbc4dacdc30f4ccf8324, type: 3}
-  - {fileID: 21300000, guid: 204f2a06deaf45a4d92c9ef816bb5b73, type: 3}
-  - {fileID: 21300000, guid: 959182cdb4e154741abc02e7ec0037d7, type: 3}
-  - {fileID: 21300000, guid: d3e254bee0e34e146a63f3526870c8af, type: 3}
-  - {fileID: 21300000, guid: a1e564f2408f27143af3ee48b35718ab, type: 3}
-  - {fileID: 21300000, guid: 72561c4b2628d5c47a3f09492335829e, type: 3}
-  - {fileID: 21300000, guid: d1da787adecf0f143b202499686cc10f, type: 3}
-  - {fileID: 21300000, guid: 9da1eacddfa20ca48be7ea2f30529ee6, type: 3}
-  - {fileID: 21300000, guid: ea6fa9c0ea91c1849bd619a3897add5b, type: 3}
-  - {fileID: 21300000, guid: 55c340225a901d14a81fc9aba5bb563a, type: 3}
-  - {fileID: 21300000, guid: 3c001bb7d005868458cc353e05c0edd0, type: 3}
-  - {fileID: 21300000, guid: 8ef55995299058a42a0b7a72da2b969c, type: 3}
-  - {fileID: 21300000, guid: ff6d461b2757f1f46a79c74fb3d30710, type: 3}
-  - {fileID: 21300000, guid: 0bf7ae6843b91db4692a371baedee505, type: 3}
-  - {fileID: 21300000, guid: d2d7c204d6ef7244a9cda3716837b3ab, type: 3}
-  - {fileID: 21300000, guid: f7ca18d6048d67d4fb5fd8eaed8d3764, type: 3}
   ScrollDesksUp: {fileID: 232612885}
   ScrollDesksDown: {fileID: 1765451718}
 --- !u!1 &771092358
@@ -3040,7 +3026,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 1907086301861257898, guid: 78c7c735b033d2b4783e3351330974b8, type: 3}
       propertyPath: m_fontSize
-      value: 19
+      value: 16.6
       objectReference: {fileID: 0}
     - target: {fileID: 2342778058511548740, guid: 78c7c735b033d2b4783e3351330974b8, type: 3}
       propertyPath: m_Enabled
@@ -3054,6 +3040,10 @@ PrefabInstance:
       propertyPath: ID
       value: 
       objectReference: {fileID: 0}
+    - target: {fileID: 5132836664354303180, guid: 78c7c735b033d2b4783e3351330974b8, type: 3}
+      propertyPath: tile
+      value: 
+      objectReference: {fileID: 2800000, guid: ad3b516459a1537478dbc2a8970ad799, type: 3}
     - target: {fileID: 5132836664354303180, guid: 78c7c735b033d2b4783e3351330974b8, type: 3}
       propertyPath: UnlockCost
       value: 6000
@@ -3430,7 +3420,7 @@ PrefabInstance:
     - target: {fileID: 1116119878229171349, guid: 35cd561351a27f14e967556f0e99180b, type: 3}
       propertyPath: m_Sprite
       value: 
-      objectReference: {fileID: 4927759579659169254, guid: 372187b1486f68044801782d48978c02, type: 3}
+      objectReference: {fileID: -1528015151, guid: 8650cca5bc3d5134a8e29979422148ae, type: 3}
     - target: {fileID: 2118569818280520770, guid: 35cd561351a27f14e967556f0e99180b, type: 3}
       propertyPath: ID
       value: Gems
@@ -3545,7 +3535,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 2916819536027496575, guid: 35cd561351a27f14e967556f0e99180b, type: 3}
       propertyPath: m_fontSize
-      value: 28.05
+      value: 24.5
       objectReference: {fileID: 0}
     - target: {fileID: 2916819536027496575, guid: 35cd561351a27f14e967556f0e99180b, type: 3}
       propertyPath: m_VerticalAlignment
@@ -3596,24 +3586,48 @@ PrefabInstance:
       value: 44.699997
       objectReference: {fileID: 0}
     - target: {fileID: 8014460324261374071, guid: 35cd561351a27f14e967556f0e99180b, type: 3}
+      propertyPath: m_AnchorMax.x
+      value: 0.878
+      objectReference: {fileID: 0}
+    - target: {fileID: 8014460324261374071, guid: 35cd561351a27f14e967556f0e99180b, type: 3}
+      propertyPath: m_AnchorMax.y
+      value: 0.8947913
+      objectReference: {fileID: 0}
+    - target: {fileID: 8014460324261374071, guid: 35cd561351a27f14e967556f0e99180b, type: 3}
+      propertyPath: m_AnchorMin.x
+      value: 0.12200001
+      objectReference: {fileID: 0}
+    - target: {fileID: 8014460324261374071, guid: 35cd561351a27f14e967556f0e99180b, type: 3}
+      propertyPath: m_AnchorMin.y
+      value: 0.105000004
+      objectReference: {fileID: 0}
+    - target: {fileID: 8014460324261374071, guid: 35cd561351a27f14e967556f0e99180b, type: 3}
       propertyPath: m_SizeDelta.x
-      value: 90
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 8014460324261374071, guid: 35cd561351a27f14e967556f0e99180b, type: 3}
       propertyPath: m_SizeDelta.y
-      value: 92.85715
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 8014460324261374071, guid: 35cd561351a27f14e967556f0e99180b, type: 3}
       propertyPath: m_LocalScale.x
-      value: 1.76
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 8014460324261374071, guid: 35cd561351a27f14e967556f0e99180b, type: 3}
       propertyPath: m_LocalScale.y
-      value: 1.76
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 8014460324261374071, guid: 35cd561351a27f14e967556f0e99180b, type: 3}
       propertyPath: m_LocalScale.z
-      value: 1.76
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 8014460324261374071, guid: 35cd561351a27f14e967556f0e99180b, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8014460324261374071, guid: 35cd561351a27f14e967556f0e99180b, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 8014460324261374071, guid: 35cd561351a27f14e967556f0e99180b, type: 3}
       propertyPath: m_AnchoredPosition.x
@@ -3992,7 +4006,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 1907086301861257898, guid: 78c7c735b033d2b4783e3351330974b8, type: 3}
       propertyPath: m_fontSize
-      value: 19
+      value: 16.6
       objectReference: {fileID: 0}
     - target: {fileID: 2342778058511548740, guid: 78c7c735b033d2b4783e3351330974b8, type: 3}
       propertyPath: m_Enabled
@@ -4006,6 +4020,10 @@ PrefabInstance:
       propertyPath: ID
       value: 
       objectReference: {fileID: 0}
+    - target: {fileID: 5132836664354303180, guid: 78c7c735b033d2b4783e3351330974b8, type: 3}
+      propertyPath: tile
+      value: 
+      objectReference: {fileID: 2800000, guid: ad3b516459a1537478dbc2a8970ad799, type: 3}
     - target: {fileID: 5132836664354303180, guid: 78c7c735b033d2b4783e3351330974b8, type: 3}
       propertyPath: UnlockCost
       value: 12000
@@ -4299,7 +4317,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 1907086301861257898, guid: 78c7c735b033d2b4783e3351330974b8, type: 3}
       propertyPath: m_fontSize
-      value: 19
+      value: 16.6
       objectReference: {fileID: 0}
     - target: {fileID: 2342778058511548740, guid: 78c7c735b033d2b4783e3351330974b8, type: 3}
       propertyPath: m_Enabled
@@ -4309,6 +4327,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: DeckToggle (5)
       objectReference: {fileID: 0}
+    - target: {fileID: 5132836664354303180, guid: 78c7c735b033d2b4783e3351330974b8, type: 3}
+      propertyPath: tile
+      value: 
+      objectReference: {fileID: 2800000, guid: ad3b516459a1537478dbc2a8970ad799, type: 3}
     - target: {fileID: 5132836664354303180, guid: 78c7c735b033d2b4783e3351330974b8, type: 3}
       propertyPath: UnlockCost
       value: 3000
@@ -6265,12 +6287,16 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 1907086301861257898, guid: 78c7c735b033d2b4783e3351330974b8, type: 3}
       propertyPath: m_fontSize
-      value: 30.65
+      value: 26.8
       objectReference: {fileID: 0}
     - target: {fileID: 5115981058853902728, guid: 78c7c735b033d2b4783e3351330974b8, type: 3}
       propertyPath: m_Name
       value: DeckToggle (4)
       objectReference: {fileID: 0}
+    - target: {fileID: 5132836664354303180, guid: 78c7c735b033d2b4783e3351330974b8, type: 3}
+      propertyPath: tile
+      value: 
+      objectReference: {fileID: 2800000, guid: ad3b516459a1537478dbc2a8970ad799, type: 3}
     - target: {fileID: 7703560786967402551, guid: 78c7c735b033d2b4783e3351330974b8, type: 3}
       propertyPath: m_Pivot.x
       value: 0.5

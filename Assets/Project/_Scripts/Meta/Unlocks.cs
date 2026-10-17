@@ -3,6 +3,8 @@
 [CreateAssetMenu(fileName = "Unlocks", menuName = "Majhong/Unlocks")]
 public class Unlocks : ScriptableObject
 {
+    public int AllLevelsCount => 2 + KeyWords.Length + MedalKeyWords.Length; // 2 - is default opened levels
+
     public int[] Levels =
     {
         3000,//Cat
@@ -44,5 +46,6 @@ public class Unlocks : ScriptableObject
         "Wall",
         "TheCube"
     };
-    public Sprite[] Sprites;
+    //public Sprite[] Sprites;
+    public Desk2[] LevelsData;
 }

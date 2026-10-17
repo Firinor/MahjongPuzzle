@@ -16,6 +16,8 @@ public class PlayerProgressUnlockManager : MonoBehaviour
     private SaveData player;
 
     [SerializeField]
+    private Desk2[] DefaultDesks;
+    [SerializeField]
     private Unlocks unlocks;
     
     [SerializeField] 
@@ -38,8 +40,6 @@ public class PlayerProgressUnlockManager : MonoBehaviour
     public TextMeshProUGUI gameModeText;
     [SerializeField] 
     private List<DeskToggle> desks;
-    [SerializeField] 
-    private List<Sprite> deskSprites;
     [SerializeField] 
     private Button ScrollDesksUp;
     [SerializeField] 
@@ -94,8 +94,8 @@ public class PlayerProgressUnlockManager : MonoBehaviour
         int scrollIndex = scrollDeskIndex;
         if (scrollIndex % 2 != 0)
             scrollIndex--;
-        if (scrollIndex >= deskSprites.Count - 4)
-            scrollIndex = deskSprites.Count - 4;
+        if (scrollIndex >= unlocks.AllLevelsCount - 4)
+            scrollIndex = unlocks.AllLevelsCount - 4;
         scrollDeskIndex = scrollIndex;
         
         FillDesks();
@@ -113,7 +113,7 @@ public class PlayerProgressUnlockManager : MonoBehaviour
     }
     public void DeckDown()
     {
-        if(scrollDeskIndex >= deskSprites.Count - 4)
+        if(scrollDeskIndex >= unlocks.AllLevelsCount - 4)
             return;
         scrollDeskIndex+=2;
         
@@ -132,25 +132,26 @@ public class PlayerProgressUnlockManager : MonoBehaviour
 
     private void UnlocksProgress()
     {
-        unlockedDesks[0].Sprite = deskSprites[0];
         unlockedDesks[0].MedalsCount = player.MedalsCountByLevel(unlockedDesks[0].ID);
-        unlockedDesks[1].Sprite = deskSprites[1];
+        unlockedDesks[0].Desk = DefaultDesks[0];
         unlockedDesks[1].MedalsCount = player.MedalsCountByLevel(unlockedDesks[1].ID);
+        unlockedDesks[1].Desk = DefaultDesks[1];
         
         int coins = player.GoldCoins;
         for(int i = 0; i < unlocks.KeyWords.Length; i++)
         {
-            Sprite deskSprite = deskSprites.FirstOrDefault(d => string.Equals(d.name, unlocks.KeyWords[i]));
-            if (deskSprite is null)
+            //Desk2 desk = unlocks.LevelsData.First(l => string.Equals(l.ID, unlocks.KeyWords[i]));
+            //Sprite deskSprite = GetLevelRender(desk);
+            //if (deskSprite is null)
+            //{
+            if (string.Equals(unlocks.KeyWords[i], "Euro"))
             {
-                if (string.Equals(unlocks.KeyWords[i], "Euro")
-                    && coins >= unlocks.Levels[i])
-                {
+                if(coins >= unlocks.Levels[i])
                     tiles[1].Unlock();
-                }
-                //Debug.Log(unlocks.KeyWords[i]);
                 continue;
             }
+            //Debug.Log(unlocks.KeyWords[i]);
+            //}
             
             LevelStruct newLevel = new();
             newLevel.ID = unlocks.KeyWords[i];
@@ -158,24 +159,24 @@ public class PlayerProgressUnlockManager : MonoBehaviour
             newLevel.UnlockCost = unlocks.Levels[i];
             newLevel.CurrencySprite = CoinSprite;
             newLevel.MedalsCount = player.MedalsCountByLevel(newLevel.ID);
-            newLevel.Sprite = deskSprite;
+            newLevel.Desk = unlocks.LevelsData.First(l => string.Equals(l.ID, newLevel.ID));
             unlockedDesks.Add(newLevel);
         }
         int medals = player.MedalsCount;
         int indexPosition = 3;
         for(int i = 0; i < unlocks.MedalKeyWords.Length; i++)
         {
-            Sprite deskSprite = deskSprites.FirstOrDefault(d => string.Equals(d.name, unlocks.MedalKeyWords[i]));
-            if (deskSprite is null)
+            //Sprite deskSprite = deskSprites.FirstOrDefault(d => string.Equals(d.name, unlocks.MedalKeyWords[i]));
+            //if (deskSprite is null)
+            //{
+            if (string.Equals(unlocks.MedalKeyWords[i], "Taro"))
             {
-                if (string.Equals(unlocks.KeyWords[i], "Taro")
-                    && coins >= unlocks.Levels[i])
-                {
+                if(coins >= unlocks.MedalLevels[i])
                     tiles[2].Unlock();
-                }
-                //Debug.Log(unlocks.MedalKeyWords[i]);
                 continue;
             }
+            //Debug.Log(unlocks.MedalKeyWords[i]);
+           // }
             
             LevelStruct newLevel = new();
             newLevel.ID = unlocks.MedalKeyWords[i];
@@ -183,7 +184,7 @@ public class PlayerProgressUnlockManager : MonoBehaviour
             newLevel.UnlockCost = unlocks.MedalLevels[i];
             newLevel.CurrencySprite = MedalSprite;
             newLevel.MedalsCount = player.MedalsCountByLevel(newLevel.ID);
-            newLevel.Sprite = deskSprite;
+            newLevel.Desk = unlocks.LevelsData.First(l => string.Equals(l.ID, newLevel.ID));
             if (i < unlocks.MedalKeyWords.Length - 1)
             {
                 unlockedDesks.Insert(indexPosition, newLevel);
@@ -281,7 +282,7 @@ public class PlayerProgressUnlockManager : MonoBehaviour
         }
         player.Save();
     }
-
+    
     private void OnDestroy()
     {
         foreach (var t in tiles)
@@ -299,7 +300,8 @@ public class PlayerProgressUnlockManager : MonoBehaviour
 public class LevelStruct
 {
     public string ID;
-    public Sprite Sprite;
+    public Desk2 Desk;
+    //public Sprite Sprite;
     public bool IsUnlocked;
     public int UnlockCost;
     public Sprite CurrencySprite;
