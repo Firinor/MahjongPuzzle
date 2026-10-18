@@ -1,4 +1,5 @@
-﻿using System.Collections.Generic;
+﻿using System;
+using System.Collections.Generic;
 using UnityEngine;
 
 public static class DeskRenderer
@@ -16,77 +17,132 @@ public static class DeskRenderer
         new KeyValuePair<float, Color>(-3.648f, Color.white),
     };
     
-    public static Sprite GetLevelRender(Desk2 desk, Texture2D tile)
+    public static Sprite GetLevelRender(Desk2 desk, Texture2D tile, float multiplicator = 1)
     {
-        if (resultsCash.TryGetValue(desk, out var sprite))
-            return sprite;
+        //Debug.Log(desk.ID);
+        
+        if (resultsCash.TryGetValue(desk, out var spriteResult))
+            return spriteResult;
         
         float minX = float.MaxValue, maxX = float.MinValue;
         float minY = float.MaxValue, maxY = float.MinValue;
         foreach (DeckTile t in desk.TilesPositions)
         {
-            minX = Mathf.Min(minX, t.position.x); 
-            maxX = Mathf.Max(maxX, t.position.x);
-            minY = Mathf.Min(minY, t.position.y); 
-            maxY = Mathf.Max(maxY, t.position.y);
+            minX = Mathf.Min(minX, t.position.x * multiplicator); 
+            maxX = Mathf.Max(maxX, t.position.x * multiplicator);
+            minY = Mathf.Min(minY, t.position.y * multiplicator); 
+            maxY = Mathf.Max(maxY, t.position.y * multiplicator);
         }
         
-        const float stepX = 0.836f;
-        const float stepY = 1.14f;
-
-        int pixelsPerUnit = 100;
-        int texW = Mathf.CeilToInt((maxX - minX + stepX) * pixelsPerUnit);
-        int texH = Mathf.CeilToInt((maxY - minY + stepY) * pixelsPerUnit);
+        float stepX = 0.836f * multiplicator;
+        float stepY = 1.14f * multiplicator;
         
-        var tex = new Texture2D(texW, texH, TextureFormat.RGBA32, false)
+        int pixelsPerUnit = 100;
+        
+        int textureWidth  = Mathf.CeilToInt((maxX - minX + stepX) * pixelsPerUnit);
+        int textureHeight = Mathf.CeilToInt((maxY - minY + stepY) * pixelsPerUnit);
+        
+        var tex = new Texture2D(textureWidth, textureHeight, TextureFormat.RGBA32, false)
         {
-            filterMode = FilterMode.Point,
-            wrapMode = TextureWrapMode.Clamp
+            filterMode = FilterMode.Bilinear
         };
+        var pixels = new Color32[textureWidth * textureHeight];
+        //for (int i = 0; i < pixels.Length; i++) 
+        //    pixels[i] = Color.clear;
 
-        var pixels = new Color32[texW * texH];
-        var clear = new Color32(0, 0, 0, 0);
-        for (int i = 0; i < pixels.Length; i++) pixels[i] = clear;
+        var tilePixels = tile.GetPixels32();
+        int tileWidth = tile.width, tileHeight = tile.height;
 
-        var src = tile.GetPixels32();
-        int tw = tile.width, th = tile.height;
-
-        int dw = Mathf.RoundToInt(stepX * pixelsPerUnit);
-        int dh = Mathf.RoundToInt(stepY * pixelsPerUnit);
-
+        int deltaWidth = Mathf.RoundToInt(stepX * pixelsPerUnit);
+        int deltaHeight = Mathf.RoundToInt(stepY * pixelsPerUnit);
+        
         foreach (DeckTile t in desk.TilesPositions)
         {
-            Color tint = NearestColor(t.position.z);
+            if(!IsVisible(t))
+                continue;
             
-            int px = Mathf.RoundToInt((t.position.x - minX) * pixelsPerUnit);
-            int py = Mathf.RoundToInt((t.position.y - minY) * pixelsPerUnit);
+            Color layerColor = NearestColor(t.position.z);
+            
+            int cellCenterX = Mathf.RoundToInt((t.position.x * multiplicator - minX + stepX/2) * pixelsPerUnit);
+            int cellCenterY = Mathf.RoundToInt((t.position.y * multiplicator - minY + stepY/2) * pixelsPerUnit);
+            
+            int pixelX = cellCenterX - tileWidth  / 2;
+            int pixelY = cellCenterY - tileHeight / 2;
+            
+            int destX0 = cellCenterX - deltaWidth  / 2;
+            int destY0 = cellCenterY - deltaHeight / 2;
 
-            for (int y = 0; y < dh; y++)
+            /*for (int dy = 0; dy < deltaHeight; dy++)
             {
-                int sy = Mathf.Clamp(y * th / dh, 0, th - 1);
-                for (int x = 0; x < dw; x++)
+                int destY = destY0 + dy;
+                if (destY < 0 || destY >= textureHeight) 
+                    continue;
+                
+                int sy = dy * tileHeight / deltaHeight;
+
+                for (int dx = 0; dx < deltaWidth; dx++)
                 {
-                    int sx = Mathf.Clamp(x * tw / dw, 0, tw - 1);
-                    var c = src[sy * tw + sx];
-                    if (c.a == 0) 
+                    int destX = destX0 + dx;
+                    if (destX < 0 || destX >= textureWidth) 
                         continue;
 
-                    byte r = (byte)(c.r * tint.r);
-                    byte g = (byte)(c.g * tint.g);
-                    byte b = (byte)(c.b * tint.b);
+                    int sx = dx * tileWidth / deltaWidth;
+
+                    var sourceColor = tilePixels[sy * tileWidth + sx];
+                    if (sourceColor.a < 25) 
+                        continue;
                     
-                    int dx = px + x, dy = py + y;
-                    if (dx < 0 || dy < 0 || dx >= texW || dy >= texH) 
-                        continue;
+                    byte red = (byte)(sourceColor.r * layerColor.r);
+                    byte green = (byte)(sourceColor.g * layerColor.g);
+                    byte blue = (byte)(sourceColor.b * layerColor.b);
+                    byte alpha = (byte)(sourceColor.a * layerColor.a);
 
-                    int idx = dy * texW + dx;
-                    var dst = pixels[idx];
-                    float a = c.a / 255f;
-                    pixels[idx] = new Color32(
-                        (byte)(r * a + dst.r * (1 - a)),
-                        (byte)(g * a + dst.g * (1 - a)),
-                        (byte)(b * a + dst.b * (1 - a)),
-                        (byte)Mathf.Min(255, c.a + dst.a * (1 - a))
+                    int destinationX = destX0 + destX;
+                    int destinationY = destY0 + destY;
+                    if (destinationX < 0 || destinationY < 0 ||
+                        destinationX >= textureWidth || destinationY >= textureHeight) continue;
+
+                    int index = destinationY * textureWidth + destinationX;
+                    var destinationColor = pixels[index];
+                    float alphaFactor = alpha / 255f;
+                    pixels[index] = new Color32(
+                        (byte)(red * alphaFactor + destinationColor.r * (1 - alphaFactor)),
+                        (byte)(green * alphaFactor + destinationColor.g * (1 - alphaFactor)),
+                        (byte)(blue * alphaFactor + destinationColor.b * (1 - alphaFactor)),
+                        (byte)Mathf.Min(255, alpha + destinationColor.a * (1 - alphaFactor))
+                    );
+                }
+            }*/
+
+            for (int y = 0; y < tileHeight; y++)
+            {
+                //int sy = Mathf.Clamp(y * textureHeight / deltaHeight, 0, textureHeight - 1);
+                for (int x = 0; x < tileWidth; x++)
+                {
+                    //int sx = Mathf.Clamp(x * tileWidth / deltaWidth, 0, tileWidth - 1);
+                    
+                    var sourceColor = tilePixels[y * tileWidth + x];
+                    if (sourceColor.a < 0.1f) 
+                        continue;
+                    
+                    byte red = (byte)(sourceColor.r * layerColor.r);
+                    byte green = (byte)(sourceColor.g * layerColor.g);
+                    byte blue = (byte)(sourceColor.b * layerColor.b);
+                    byte alpha = (byte)(sourceColor.a * layerColor.a);
+
+                    int destinationX = pixelX + x;
+                    int destinationY = pixelY + y;
+                    if (destinationX < 0 || destinationY < 0 ||
+                        destinationX >= textureWidth || destinationY >= textureHeight) continue;
+
+                    int index = destinationY * textureWidth + destinationX;
+                    var destinationColor = pixels[index];
+                    float alphaFactor = alpha / 255f;
+                    pixels[index] = new Color32(
+                        (byte)(red * alphaFactor + destinationColor.r * (1 - alphaFactor)),
+                        (byte)(green * alphaFactor + destinationColor.g * (1 - alphaFactor)),
+                        (byte)(blue * alphaFactor + destinationColor.b * (1 - alphaFactor)),
+                        (byte)Mathf.Min(255, alpha + destinationColor.a * (1 - alphaFactor))
                     );
                 }
             }
@@ -98,15 +154,106 @@ public static class DeskRenderer
         resultsCash.Add(desk,
             Sprite.Create(
             tex,
-            new Rect(0, 0, texW, texH),
+            new Rect(0, 0, textureWidth, textureHeight),
             new Vector2(0.5f, 0.5f),
             pixelsPerUnit
         ));
         return resultsCash[desk];
     }
-    
+
+    private static bool IsVisible(DeckTile tile)
+    {
+        if(tile.UpNeighbors.Count >= 4)
+            return false;
+
+        if(tile.UpNeighbors.Count == 0)
+            return true;
+        
+        bool[] covered = new bool[4];
+        
+        foreach (var neighbor in tile.UpNeighbors)
+        {
+            float deltaX = neighbor.x - tile.position.x;
+            float deltaY = neighbor.y - tile.position.y;
+
+            //center
+            if (Mathf.Abs(deltaX) < .1f && Mathf.Abs(deltaY) < .1f)
+            {
+                return false;
+            }
+            
+            //up
+            if (Mathf.Abs(deltaX) < .1f && deltaY > .1f)
+            {
+                covered[0] = covered[1] = true; 
+                continue;
+            }
+            
+            //up-right
+            if (deltaX > .1f && deltaY > .1f)
+            {
+                covered[1] = true; 
+                continue;
+            }
+            
+            //right
+            if (deltaX > .1f && Mathf.Abs(deltaY) < .1f)
+            {
+                covered[1] = covered[3] = true;
+                continue;
+            }
+            
+            //bot-right
+            if (deltaX > .1f && deltaY < -.1f)
+            {
+                covered[3] = true; 
+                continue;
+            }
+            
+            //bot
+            if (Mathf.Abs(deltaX) < .1f && deltaY < -.1f)
+            {
+                covered[2] = covered[3] = true;
+                continue;
+            }
+            
+            //bot-left
+            if (deltaX < -.1f && deltaY < -.1f)
+            {
+                covered[2] = true;
+                continue;
+            }
+            
+            //left
+            if (deltaX < -.1f && Mathf.Abs(deltaY) < .1f)
+            {
+                covered[0] = covered[2] = true;
+                continue;
+            }
+            
+            //up-left
+            if (deltaX < -.1f && deltaY > .1f)
+            {
+                covered[0] = true;
+                continue;
+            }
+
+            Debug.LogError(tile.UpNeighbors.Count + ") tile.position: " + tile.position + " neighbor: " + neighbor);
+            //throw new Exception();
+        }
+
+        foreach (var c in covered)
+        {
+            if (!c)
+                return true;
+        }
+        
+        return false;
+    }
+
     private static Color NearestColor(float z)
     {
+        //return Color.white;
         float best = float.MaxValue;
         Color result = Color.white;
         foreach (var kv in palette)

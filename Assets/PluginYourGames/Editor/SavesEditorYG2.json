@@ -7,10 +7,10 @@
         false,
         false
     ],
-    "idSave": 1044,
+    "idSave": 1050,
     "GoldCoins": 1000000,
-    "tilesID": "Gems",
-    "deskID": "Wall",
+    "tilesID": "Euro",
+    "deskID": "ClassicDesk",
     "Difficulty": 1,
     "GameMode": 0,
     "GoldMedals": 0,
