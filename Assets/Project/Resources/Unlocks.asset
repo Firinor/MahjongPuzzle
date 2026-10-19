@@ -12,8 +12,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 4a05709805de4476a1bd5dd9c3ed66cb, type: 3}
   m_Name: Unlocks
   m_EditorClassIdentifier: Assembly-CSharp::Unlocks
-  Levels: f4010000d007000070170000e02e0000204e0000007d0000b0b3000030f2000080380100a0860100400d0300
-  MedalLevels: 040000000a00000014000000
+  Levels: f4010000d007000070170000e02e0000204e0000007d0000b0b3000030f2000080380100a0860100400d030040420f00
+  MedalLevels: 01000000020000000600000014000000
   KeyWords:
   - Cat
   - Euro
@@ -26,7 +26,9 @@ MonoBehaviour:
   - Kiwi
   - Fish
   - Elefant
+  - Castle
   MedalKeyWords:
+  - Mountain
   - Taro
   - Wall
   - TheCube
@@ -37,11 +39,13 @@ MonoBehaviour:
   - {fileID: 11400000, guid: d1e754834059be94396498bf51de0e56, type: 2}
   - {fileID: 11400000, guid: 5f47a597d623f904f9a53aa88e4e1734, type: 2}
   - {fileID: 11400000, guid: cbed5216bfc2a474bb35a515dcf8de26, type: 2}
-  - {fileID: 11400000, guid: 8da1b72d87facf940ac0a68706cbcd1e, type: 2}
+  - {fileID: 11400000, guid: 49b33597790067b4383f559365c88274, type: 2}
   - {fileID: 11400000, guid: 3939754c67a90b94ca2e11f8be04206a, type: 2}
   - {fileID: 11400000, guid: 28892666ee67767478c5a9e4d4199aba, type: 2}
   - {fileID: 11400000, guid: 1657f2d492515d04b9e5c1e2b6661208, type: 2}
   - {fileID: 11400000, guid: 7e375968844e7244cb6ce3b108ed3acd, type: 2}
-  - {fileID: 11400000, guid: 898d92cc49e897341810d33621fd1105, type: 2}
   - {fileID: 11400000, guid: b6392cfbd594f4d49b7ff5f56760db73, type: 2}
-  - {fileID: 11400000, guid: 59d565ea04cc2ea4aa5b39948d73fcf5, type: 2}
+  - {fileID: 11400000, guid: 00d395a7e98c0d94084ef38dcddcb31d, type: 2}
+  - {fileID: 11400000, guid: dcc727bb0378c7d468c0947550cf3f52, type: 2}
+  - {fileID: 11400000, guid: 24cd2e2991048d1469891b3494f4e8d2, type: 2}
+  - {fileID: 11400000, guid: 898d92cc49e897341810d33621fd1105, type: 2}

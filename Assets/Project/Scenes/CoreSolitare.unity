@@ -522,7 +522,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: cb8ff8fd22c53df4580f85352cd3123d, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::TilePool
-  prefab: {fileID: 7213625471800526216, guid: 266fa307b4cb40341b38f6c10bc74423, type: 3}
+  prefab: {fileID: 7213625471800526216, guid: 453853bf00ca14d498c08c57106a2df0, type: 3}
 --- !u!1 &180524333
 GameObject:
   m_ObjectHideFlags: 0
@@ -8964,21 +8964,7 @@ MonoBehaviour:
   tiles:
   - {fileID: 11400000, guid: ec676baa47e0f1040b537b6fdd1f43f0, type: 2}
   - {fileID: 11400000, guid: ec90bf70326b34d46a0fb28c662b5c70, type: 2}
-  desks2:
-  - {fileID: 11400000, guid: d1e754834059be94396498bf51de0e56, type: 2}
-  - {fileID: 11400000, guid: 194a81e12980ace4da82806502e3a492, type: 2}
-  - {fileID: 11400000, guid: 57a2d2e8b811975489d093a35c4a47af, type: 2}
-  - {fileID: 11400000, guid: 3dd6cb36e7d9c4f49849186354bf634a, type: 2}
-  - {fileID: 11400000, guid: 3939754c67a90b94ca2e11f8be04206a, type: 2}
-  - {fileID: 11400000, guid: 1657f2d492515d04b9e5c1e2b6661208, type: 2}
-  - {fileID: 11400000, guid: 7e375968844e7244cb6ce3b108ed3acd, type: 2}
-  - {fileID: 11400000, guid: b6392cfbd594f4d49b7ff5f56760db73, type: 2}
-  - {fileID: 11400000, guid: 5f47a597d623f904f9a53aa88e4e1734, type: 2}
-  - {fileID: 11400000, guid: 28892666ee67767478c5a9e4d4199aba, type: 2}
-  - {fileID: 11400000, guid: 8da1b72d87facf940ac0a68706cbcd1e, type: 2}
-  - {fileID: 11400000, guid: cbed5216bfc2a474bb35a515dcf8de26, type: 2}
-  - {fileID: 11400000, guid: 59d565ea04cc2ea4aa5b39948d73fcf5, type: 2}
-  - {fileID: 11400000, guid: 898d92cc49e897341810d33621fd1105, type: 2}
+  unlocks: {fileID: 11400000, guid: dd449b549beae0e468c4de99e1269b31, type: 2}
   settings: {fileID: 1575189758}
   pool: {fileID: 171712896}
   rulesManager: {fileID: 180524335}

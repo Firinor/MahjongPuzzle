@@ -11,7 +11,7 @@ public class CoreBootstrap : MonoBehaviour
     [SerializeField] 
     private TilesData[] tiles;
     [SerializeField] 
-    private Desk2[] desks2;
+    private Unlocks unlocks;
     //[SerializeField, Min(9)] 
     //private int NumberOfUniqueTiles;
     [SerializeField] 
@@ -60,7 +60,7 @@ public class CoreBootstrap : MonoBehaviour
         settings.Initialize();
         pool.ClearAll(instant: true);
         StartCoroutine(DeckInitialize(EmptyDesk()));
-        rulesManager.Initialize(player, desks2);
+        rulesManager.Initialize(player, unlocks.LevelsData);
         spells.Initialize(player);
         cameraMover.Initialize();
         cameraStartPosition.Initialize(player);
@@ -169,7 +169,7 @@ public class CoreBootstrap : MonoBehaviour
         player = SaveData.GetPlayer();
         player.FirstLoad();
         tileData = tiles.First(t => string.Equals(t.ID, player.TilesID));
-        desk = desks2.First(d => string.Equals(d.ID, player.DeskID));
+        desk = unlocks.LevelsData.First(d => string.Equals(d.ID, player.DeskID));
     }
 
     public void Shuffle()

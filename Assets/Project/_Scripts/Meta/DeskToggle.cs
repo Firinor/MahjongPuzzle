@@ -22,7 +22,7 @@ public class DeskToggle : MonoBehaviour
         ImageBackground.enabled = level.IsUnlocked;
         ID = level.ID;
         Image.enabled = level.IsUnlocked;
-        Image.sprite = DeskRenderer.GetLevelRender(level.Desk, tile, multiplicator:.26f);
+        Image.sprite = DeskRenderer.GetLevelRender(level.Desk, tile, multiplicator:.265f);
         Medal1.enabled = level.MedalsCount > 0;
         Medal2.enabled = level.MedalsCount > 1;
         UnlockCostText.text = level.UnlockCost.ToString();

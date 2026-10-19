@@ -127,6 +127,7 @@ public class PrefsSaveData : SaveData
         GoldMedals = 0;
         SilverMedals = 0;
         BronzeMedals = 0;
+        levelStars = new();
         Save();
     }
 

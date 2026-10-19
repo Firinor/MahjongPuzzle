@@ -7,24 +7,16 @@
         false,
         false
     ],
-    "idSave": 1050,
-    "GoldCoins": 1000000,
+    "idSave": 1105,
+    "GoldCoins": 31000000,
     "tilesID": "Euro",
-    "deskID": "ClassicDesk",
+    "deskID": "Fish",
     "Difficulty": 1,
     "GameMode": 0,
     "GoldMedals": 0,
     "SilverMedals": 0,
     "BronzeMedals": 0,
     "LevelStars": [
-        {
-            "ID": "ClassicDesk",
-            "medalCount": 2
-        },
-        {
-            "ID": "ClassicDeskAlter",
-            "medalCount": 2
-        },
         {
             "ID": "Butterfly",
             "medalCount": 2
@@ -34,7 +26,31 @@
             "medalCount": 2
         },
         {
+            "ID": "ClassicDeskAlter",
+            "medalCount": 2
+        },
+        {
+            "ID": "ClassicDesk",
+            "medalCount": 2
+        },
+        {
+            "ID": "Duck",
+            "medalCount": 2
+        },
+        {
+            "ID": "Elefant",
+            "medalCount": 2
+        },
+        {
+            "ID": "Fish",
+            "medalCount": 2
+        },
+        {
             "ID": "Flower",
+            "medalCount": 2
+        },
+        {
+            "ID": "Kiwi",
             "medalCount": 2
         },
         {
@@ -50,27 +66,19 @@
             "medalCount": 2
         },
         {
-            "ID": "Duck",
+            "ID": "Castle",
             "medalCount": 2
         },
         {
-            "ID": "Kiwi",
-            "medalCount": 2
-        },
-        {
-            "ID": "Fish",
-            "medalCount": 2
-        },
-        {
-            "ID": "Elefant",
-            "medalCount": 2
-        },
-        {
-            "ID": "TheCube",
+            "ID": "Mountain",
             "medalCount": 2
         },
         {
             "ID": "Wall",
+            "medalCount": 2
+        },
+        {
+            "ID": "TheCube",
             "medalCount": 2
         }
     ]

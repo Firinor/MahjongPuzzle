@@ -3,7 +3,7 @@
 [CreateAssetMenu(fileName = "Unlocks", menuName = "Majhong/Unlocks")]
 public class Unlocks : ScriptableObject
 {
-    public int AllLevelsCount => 2 + KeyWords.Length + MedalKeyWords.Length; // 2 - is default opened levels
+    public int AllLevelsCount => KeyWords.Length + MedalKeyWords.Length; // +2 - is default opened levels; -2 is TilesPacks "Euro" and "Taro"
 
     public int[] Levels =
     {

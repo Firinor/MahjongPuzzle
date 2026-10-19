@@ -36,25 +36,21 @@ public static class DeskRenderer
         
         float stepX = 0.836f * multiplicator;
         float stepY = 1.14f * multiplicator;
+        const int padding = 5;
         
         int pixelsPerUnit = 100;
         
-        int textureWidth  = Mathf.CeilToInt((maxX - minX + stepX) * pixelsPerUnit);
-        int textureHeight = Mathf.CeilToInt((maxY - minY + stepY) * pixelsPerUnit);
+        int textureWidth  = Mathf.CeilToInt((maxX - minX + stepX) * pixelsPerUnit + padding * 2);
+        int textureHeight = Mathf.CeilToInt((maxY - minY + stepY) * pixelsPerUnit + padding * 2);
         
         var tex = new Texture2D(textureWidth, textureHeight, TextureFormat.RGBA32, false)
         {
             filterMode = FilterMode.Bilinear
         };
         var pixels = new Color32[textureWidth * textureHeight];
-        //for (int i = 0; i < pixels.Length; i++) 
-        //    pixels[i] = Color.clear;
 
         var tilePixels = tile.GetPixels32();
         int tileWidth = tile.width, tileHeight = tile.height;
-
-        int deltaWidth = Mathf.RoundToInt(stepX * pixelsPerUnit);
-        int deltaHeight = Mathf.RoundToInt(stepY * pixelsPerUnit);
         
         foreach (DeckTile t in desk.TilesPositions)
         {
@@ -63,64 +59,16 @@ public static class DeskRenderer
             
             Color layerColor = NearestColor(t.position.z);
             
-            int cellCenterX = Mathf.RoundToInt((t.position.x * multiplicator - minX + stepX/2) * pixelsPerUnit);
-            int cellCenterY = Mathf.RoundToInt((t.position.y * multiplicator - minY + stepY/2) * pixelsPerUnit);
+            int cellCenterX = Mathf.RoundToInt((t.position.x * multiplicator - minX + stepX/2) * pixelsPerUnit) + padding;
+            int cellCenterY = Mathf.RoundToInt((t.position.y * multiplicator - minY + stepY/2) * pixelsPerUnit) + padding;
             
             int pixelX = cellCenterX - tileWidth  / 2;
             int pixelY = cellCenterY - tileHeight / 2;
-            
-            int destX0 = cellCenterX - deltaWidth  / 2;
-            int destY0 = cellCenterY - deltaHeight / 2;
-
-            /*for (int dy = 0; dy < deltaHeight; dy++)
-            {
-                int destY = destY0 + dy;
-                if (destY < 0 || destY >= textureHeight) 
-                    continue;
-                
-                int sy = dy * tileHeight / deltaHeight;
-
-                for (int dx = 0; dx < deltaWidth; dx++)
-                {
-                    int destX = destX0 + dx;
-                    if (destX < 0 || destX >= textureWidth) 
-                        continue;
-
-                    int sx = dx * tileWidth / deltaWidth;
-
-                    var sourceColor = tilePixels[sy * tileWidth + sx];
-                    if (sourceColor.a < 25) 
-                        continue;
-                    
-                    byte red = (byte)(sourceColor.r * layerColor.r);
-                    byte green = (byte)(sourceColor.g * layerColor.g);
-                    byte blue = (byte)(sourceColor.b * layerColor.b);
-                    byte alpha = (byte)(sourceColor.a * layerColor.a);
-
-                    int destinationX = destX0 + destX;
-                    int destinationY = destY0 + destY;
-                    if (destinationX < 0 || destinationY < 0 ||
-                        destinationX >= textureWidth || destinationY >= textureHeight) continue;
-
-                    int index = destinationY * textureWidth + destinationX;
-                    var destinationColor = pixels[index];
-                    float alphaFactor = alpha / 255f;
-                    pixels[index] = new Color32(
-                        (byte)(red * alphaFactor + destinationColor.r * (1 - alphaFactor)),
-                        (byte)(green * alphaFactor + destinationColor.g * (1 - alphaFactor)),
-                        (byte)(blue * alphaFactor + destinationColor.b * (1 - alphaFactor)),
-                        (byte)Mathf.Min(255, alpha + destinationColor.a * (1 - alphaFactor))
-                    );
-                }
-            }*/
 
             for (int y = 0; y < tileHeight; y++)
             {
-                //int sy = Mathf.Clamp(y * textureHeight / deltaHeight, 0, textureHeight - 1);
                 for (int x = 0; x < tileWidth; x++)
                 {
-                    //int sx = Mathf.Clamp(x * tileWidth / deltaWidth, 0, tileWidth - 1);
-                    
                     var sourceColor = tilePixels[y * tileWidth + x];
                     if (sourceColor.a < 0.1f) 
                         continue;
@@ -163,9 +111,6 @@ public static class DeskRenderer
 
     private static bool IsVisible(DeckTile tile)
     {
-        if(tile.UpNeighbors.Count >= 4)
-            return false;
-
         if(tile.UpNeighbors.Count == 0)
             return true;
         

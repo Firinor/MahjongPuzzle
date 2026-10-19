@@ -2087,7 +2087,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 2916819536027496575, guid: 35cd561351a27f14e967556f0e99180b, type: 3}
       propertyPath: m_fontSize
-      value: 13.1
+      value: 19.15
       objectReference: {fileID: 0}
     - target: {fileID: 4094400258102862114, guid: 35cd561351a27f14e967556f0e99180b, type: 3}
       propertyPath: m_Sprite
@@ -3026,7 +3026,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 1907086301861257898, guid: 78c7c735b033d2b4783e3351330974b8, type: 3}
       propertyPath: m_fontSize
-      value: 16.6
+      value: 24.35
       objectReference: {fileID: 0}
     - target: {fileID: 2342778058511548740, guid: 78c7c735b033d2b4783e3351330974b8, type: 3}
       propertyPath: m_Enabled
@@ -3043,7 +3043,7 @@ PrefabInstance:
     - target: {fileID: 5132836664354303180, guid: 78c7c735b033d2b4783e3351330974b8, type: 3}
       propertyPath: tile
       value: 
-      objectReference: {fileID: 2800000, guid: 6c76bcbfdb72e154a8227df7b1b6c9b7, type: 3}
+      objectReference: {fileID: 2800000, guid: 0e9207ba01099e84882fce5fcf194444, type: 3}
     - target: {fileID: 5132836664354303180, guid: 78c7c735b033d2b4783e3351330974b8, type: 3}
       propertyPath: UnlockCost
       value: 6000
@@ -3535,7 +3535,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 2916819536027496575, guid: 35cd561351a27f14e967556f0e99180b, type: 3}
       propertyPath: m_fontSize
-      value: 24.5
+      value: 35.9
       objectReference: {fileID: 0}
     - target: {fileID: 2916819536027496575, guid: 35cd561351a27f14e967556f0e99180b, type: 3}
       propertyPath: m_VerticalAlignment
@@ -4006,7 +4006,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 1907086301861257898, guid: 78c7c735b033d2b4783e3351330974b8, type: 3}
       propertyPath: m_fontSize
-      value: 16.6
+      value: 24.35
       objectReference: {fileID: 0}
     - target: {fileID: 2342778058511548740, guid: 78c7c735b033d2b4783e3351330974b8, type: 3}
       propertyPath: m_Enabled
@@ -4023,7 +4023,7 @@ PrefabInstance:
     - target: {fileID: 5132836664354303180, guid: 78c7c735b033d2b4783e3351330974b8, type: 3}
       propertyPath: tile
       value: 
-      objectReference: {fileID: 2800000, guid: 6c76bcbfdb72e154a8227df7b1b6c9b7, type: 3}
+      objectReference: {fileID: 2800000, guid: 0e9207ba01099e84882fce5fcf194444, type: 3}
     - target: {fileID: 5132836664354303180, guid: 78c7c735b033d2b4783e3351330974b8, type: 3}
       propertyPath: UnlockCost
       value: 12000
@@ -4317,7 +4317,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 1907086301861257898, guid: 78c7c735b033d2b4783e3351330974b8, type: 3}
       propertyPath: m_fontSize
-      value: 16.6
+      value: 24.35
       objectReference: {fileID: 0}
     - target: {fileID: 2342778058511548740, guid: 78c7c735b033d2b4783e3351330974b8, type: 3}
       propertyPath: m_Enabled
@@ -4330,7 +4330,7 @@ PrefabInstance:
     - target: {fileID: 5132836664354303180, guid: 78c7c735b033d2b4783e3351330974b8, type: 3}
       propertyPath: tile
       value: 
-      objectReference: {fileID: 2800000, guid: 6c76bcbfdb72e154a8227df7b1b6c9b7, type: 3}
+      objectReference: {fileID: 2800000, guid: 0e9207ba01099e84882fce5fcf194444, type: 3}
     - target: {fileID: 5132836664354303180, guid: 78c7c735b033d2b4783e3351330974b8, type: 3}
       propertyPath: UnlockCost
       value: 3000
@@ -6287,7 +6287,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 1907086301861257898, guid: 78c7c735b033d2b4783e3351330974b8, type: 3}
       propertyPath: m_fontSize
-      value: 26.8
+      value: 39.25
       objectReference: {fileID: 0}
     - target: {fileID: 5115981058853902728, guid: 78c7c735b033d2b4783e3351330974b8, type: 3}
       propertyPath: m_Name
@@ -6296,7 +6296,7 @@ PrefabInstance:
     - target: {fileID: 5132836664354303180, guid: 78c7c735b033d2b4783e3351330974b8, type: 3}
       propertyPath: tile
       value: 
-      objectReference: {fileID: 2800000, guid: 6c76bcbfdb72e154a8227df7b1b6c9b7, type: 3}
+      objectReference: {fileID: 2800000, guid: 0e9207ba01099e84882fce5fcf194444, type: 3}
     - target: {fileID: 7703560786967402551, guid: 78c7c735b033d2b4783e3351330974b8, type: 3}
       propertyPath: m_Pivot.x
       value: 0.5

@@ -131,6 +131,10 @@ public class YGSaveData : SaveData
 #else
         GameMode = GameMode.Solitare;
 #endif
+        GoldMedals = 0;
+        SilverMedals = 0;
+        BronzeMedals = 0;
+        LevelStars = new();
         InvokeGoldChange(GoldCoins);
         Save();
     }
