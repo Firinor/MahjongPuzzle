@@ -13,7 +13,7 @@ MonoBehaviour:
   m_Name: Unlocks
   m_EditorClassIdentifier: Assembly-CSharp::Unlocks
   Levels: f4010000d007000070170000e02e0000204e0000007d0000b0b3000030f2000080380100a0860100400d030040420f00
-  MedalLevels: 01000000020000000600000014000000
+  MedalLevels: 01000000020000000500000014000000
   KeyWords:
   - Cat
   - Euro
@@ -39,7 +39,7 @@ MonoBehaviour:
   - {fileID: 11400000, guid: d1e754834059be94396498bf51de0e56, type: 2}
   - {fileID: 11400000, guid: 5f47a597d623f904f9a53aa88e4e1734, type: 2}
   - {fileID: 11400000, guid: cbed5216bfc2a474bb35a515dcf8de26, type: 2}
-  - {fileID: 11400000, guid: 49b33597790067b4383f559365c88274, type: 2}
+  - {fileID: 11400000, guid: efeae747f3a1a9046ab1083ec9891a6f, type: 2}
   - {fileID: 11400000, guid: 3939754c67a90b94ca2e11f8be04206a, type: 2}
   - {fileID: 11400000, guid: 28892666ee67767478c5a9e4d4199aba, type: 2}
   - {fileID: 11400000, guid: 1657f2d492515d04b9e5c1e2b6661208, type: 2}

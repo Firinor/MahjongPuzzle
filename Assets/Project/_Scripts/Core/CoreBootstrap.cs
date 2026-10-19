@@ -103,8 +103,8 @@ public class CoreBootstrap : MonoBehaviour
         {
             MajhongTileView tile = pool.Get();
             tile.DisableVisual();
-            int floor = (int)(deckTile.position.z / -0.607f);
-            tile.gameObject.name = "Tile z" + floor + "x" + (int)deckTile.position.x + "y" + (int)deckTile.position.y;
+            int floor = (int)(deckTile.position.z / -0.607f);//22*30*16 default tile size * 38% scale
+            tile.gameObject.name = "Tile z" + floor + $"x{deckTile.position.x:F5}" + $"y{deckTile.position.y:F5}";
             tile.transform.position = deckTile.position;
             tile.SetData(listTiles[index]);
             index++;
@@ -252,6 +252,7 @@ public class CoreBootstrap : MonoBehaviour
             animation.EndPosition = startPosition;
             tile.transform.position = _startAnimationPosition;
             tile.gameObject.SetActive(true);
+            //Debug.Log($"{startPosition.x:F5}, {startPosition.y:F5}, {startPosition.z:F5}");
         }
         
         float delta = 0.04f;
