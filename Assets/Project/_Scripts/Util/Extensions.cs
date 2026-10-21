@@ -82,7 +82,7 @@ public static class Extensions
         }
     }
 
-    private static List<int> Full(int i)
+    public static List<int> Full(int i)
     {
         List<int> result = new List<int>(new int[i]);
         while (i > 0)

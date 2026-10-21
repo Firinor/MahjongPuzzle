@@ -145,16 +145,28 @@ public class CoreBootstrap : MonoBehaviour
     }
     private List<int> FillListWhisTiles()
     {
-        List<int> ints = Extensions.AFewCardsFromTheDeck(36, tileData.Tiles.Length);
-        int Seasons = ints[^1];
-        int Plants = ints[^2];
-        ints.Add(Seasons);
-        ints.Add(Seasons);
-        ints.Add(Seasons);
-        ints.Add(Plants);
-        ints.Add(Plants);
-        ints.Add(Plants);
+        bool coinFlip = Random.value < 0.5f;
 
+        List<int> ints;
+        if (coinFlip)
+        {
+            //Debug.Log("42 tiles");
+            ints = Extensions.AFewCardsFromTheDeck(36, tileData.Tiles.Length);
+            int Seasons = ints[^1];
+            int Plants = ints[^2];
+            ints.Add(Seasons);
+            ints.Add(Seasons);
+            ints.Add(Seasons);
+            ints.Add(Plants);
+            ints.Add(Plants);
+            ints.Add(Plants);
+        }
+        else
+        {
+            //Debug.Log("all tiles x1");
+            ints = Extensions.Full(tileData.Tiles.Length);
+        }
+        
         /*string result = "";
         foreach (var value in ints)
         {
@@ -234,11 +246,13 @@ public class CoreBootstrap : MonoBehaviour
         );
         int index = 0;
         float tileOffset = 0.003f;
+        FirPositionAnimation lastAnimation = null;
         foreach (var tile in tilesToSpawn)
         {
             tile.RaycastDisableEditor();
             Vector3 startPosition = tile.GetComponent<RectTransform>().anchoredPosition3D;
             var animation = tile.gameObject.AddComponent<FirPositionAnimation>();
+            lastAnimation = animation;
             animation.OnComplete += () =>
             {
                 animation.OnComplete = null;
@@ -253,6 +267,14 @@ public class CoreBootstrap : MonoBehaviour
             tile.transform.position = _startAnimationPosition;
             tile.gameObject.SetActive(true);
             //Debug.Log($"{startPosition.x:F5}, {startPosition.y:F5}, {startPosition.z:F5}");
+        }
+        
+        //release last pair
+        if (tilesToSpawn.Count == 2
+            && tilesToSpawn[0].UpNeighbors.Contains(tilesToSpawn[1]))
+        {
+            tilesToSpawn[0].UpNeighbors = null;
+            lastAnimation!.EndPosition = lastAnimation!.EndPosition + new Vector3(.836f, 0, 0);
         }
         
         float delta = 0.04f;

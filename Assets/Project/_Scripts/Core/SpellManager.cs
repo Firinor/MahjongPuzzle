@@ -10,6 +10,7 @@ public class SpellManager : MonoBehaviour
 {
     [SerializeField] private Button spellShuffle;
     [SerializeField] private Button spellHint;
+    [SerializeField] private Image ADSHint;
     [SerializeField] private Button spellSpotlight;
     [SerializeField] private CoreBootstrap bootstrap;
     [SerializeField] private CoreRulesManager rulesManager;
@@ -19,6 +20,7 @@ public class SpellManager : MonoBehaviour
     
     [SerializeField] private GameObject losePopup;
     [SerializeField] private Button spellShuffle2;
+    [SerializeField] private Image ADSShuffle;
     
     [SerializeField] private GameObject SpellSupply;
 
@@ -37,18 +39,27 @@ public class SpellManager : MonoBehaviour
         
         spellShuffle.onClick.AddListener(Shuffle);
         if (player.GameMode == GameMode.Solitare)
-            spellShuffle2.onClick.AddListener(AdsShuffle);
+        {
+            if(player.Difficulty >= 3)
+                spellShuffle2.onClick.AddListener(Shuffle);
+            else
+                spellShuffle2.onClick.AddListener(AdsShuffle);
+        }
         spellShuffle.gameObject.SetActive(false);
+        ADSShuffle.gameObject.SetActive(player.Difficulty < 3);
 
         spellSpotlight.onClick.AddListener(ApplySpotlight);
         spellSpotlight.gameObject.SetActive(false);
 
-        if (progress.GameMode == GameMode.Solitare
-            && player.Difficulty < 3)
+        if (progress.GameMode == GameMode.Solitare)
         {
-            spellHint.onClick.AddListener(Hint);
+            if(player.Difficulty >= 3)
+                spellHint.onClick.AddListener(AdsHint);
+            else
+                spellHint.onClick.AddListener(Hint);
         }
         spellHint.gameObject.SetActive(false);
+        ADSHint.gameObject.SetActive(player.Difficulty >= 3);
         
         rulesManager.OnTilesChanged += TrySpotlight;
         
@@ -63,13 +74,12 @@ public class SpellManager : MonoBehaviour
         spellShuffle.GetComponent<ButtonClick>().Initialize();
         spellSpotlight.gameObject.SetActive(true);
         spellSpotlight.GetComponent<ButtonClick>().Initialize();
-        if (player.GameMode == GameMode.Solitare
-            && player.Difficulty < 3)
+        if (player.GameMode == GameMode.Solitare)
         {
             spellHint.gameObject.SetActive(true);
             spellHint.GetComponent<ButtonClick>().Initialize();
         }
-
+            
         if(isAnimationComplete)
             return;
         
@@ -112,6 +122,15 @@ public class SpellManager : MonoBehaviour
         bootstrap.Shuffle();
         
         losePopup.SetActive(false);
+    }
+
+    private void AdsHint()
+    {
+#if IS_YANDEX
+        YG2.RewardedAdvShow("Hint", Hint);
+#else
+        Hint();
+#endif
     }
 
     private void Hint()
