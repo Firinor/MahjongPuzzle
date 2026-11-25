@@ -29,6 +29,4 @@ public class DeskToggle : MonoBehaviour
         UnlockCostImage.sprite = level.CurrencySprite;
         UnlockButton.SetActive(!level.IsUnlocked);
     }
-    
-    
 }

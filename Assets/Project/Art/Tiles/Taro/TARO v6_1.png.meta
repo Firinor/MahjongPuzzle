@@ -1,0 +1,2508 @@
+fileFormatVersion: 2
+guid: f80cf1e33b41b5d44ae54309444fdc31
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 8532743095975322327
+    second: TARO v6_1_________0
+  - first:
+      213: 595600111135333846
+    second: TARO v6_1_________1
+  - first:
+      213: 2667077171306336932
+    second: TARO v6_1_________2
+  - first:
+      213: 8868150757756826788
+    second: TARO v6_1_________3
+  - first:
+      213: -736422356338125379
+    second: TARO v6_1_________4
+  - first:
+      213: 8676078210205952459
+    second: TARO v6_1_________5
+  - first:
+      213: -6475232645533637319
+    second: TARO v6_1_________6
+  - first:
+      213: -2240827076808055484
+    second: TARO v6_1_________7
+  - first:
+      213: -9098909152953643947
+    second: TARO v6_1_________8
+  - first:
+      213: 444335869433085329
+    second: TARO v6_1_________9
+  - first:
+      213: 4466502063505060141
+    second: TARO v6_1_________10
+  - first:
+      213: 3313318196577344462
+    second: TARO v6_1_________11
+  - first:
+      213: 8957984478012389071
+    second: TARO v6_1_________12
+  - first:
+      213: 6479758832014924782
+    second: TARO v6_1_________13
+  - first:
+      213: 8822196091652771876
+    second: TARO v6_1_________14
+  - first:
+      213: 7859152351866941248
+    second: TARO v6_1_________15
+  - first:
+      213: -8825938768673575900
+    second: TARO v6_1_________16
+  - first:
+      213: -459686157134088809
+    second: TARO v6_1_________17
+  - first:
+      213: 9062706874690338047
+    second: TARO v6_1_________18
+  - first:
+      213: 7054512408027990661
+    second: TARO v6_1_________19
+  - first:
+      213: 2026304836695603933
+    second: TARO v6_1_________20
+  - first:
+      213: -2298497448098439677
+    second: TARO v6_1_________21
+  - first:
+      213: -8182342666443947223
+    second: TARO v6_1_________22
+  - first:
+      213: -7975415334677934300
+    second: TARO v6_1_________23
+  - first:
+      213: -1273874189148591811
+    second: TARO v6_1_________24
+  - first:
+      213: -8290581199691585757
+    second: TARO v6_1_________25
+  - first:
+      213: 6270675948097010155
+    second: TARO v6_1_________26
+  - first:
+      213: 3258664843978463426
+    second: TARO v6_1_________27
+  - first:
+      213: -8155747976741673923
+    second: TARO v6_1_________28
+  - first:
+      213: 7655612867612308803
+    second: TARO v6_1_________29
+  - first:
+      213: -4293064796682046068
+    second: TARO v6_1_________30
+  - first:
+      213: -8316154857732976074
+    second: TARO v6_1_________31
+  - first:
+      213: 8179650436431352161
+    second: TARO v6_1_________32
+  - first:
+      213: -4861897573599031883
+    second: TARO v6_1_________33
+  - first:
+      213: -622039767437656991
+    second: TARO v6_1_________34
+  - first:
+      213: -6871627845375831315
+    second: TARO v6_1_________35
+  - first:
+      213: 6814486270178724131
+    second: TARO v6_1_________36
+  - first:
+      213: -4848694575579807531
+    second: TARO v6_1_________37
+  - first:
+      213: -2178232738496922289
+    second: TARO v6_1_________38
+  - first:
+      213: 1190320084829248003
+    second: TARO v6_1_________39
+  - first:
+      213: -6966918341448906835
+    second: TARO v6_1_________40
+  - first:
+      213: -1037757167240933230
+    second: TARO v6_1_________41
+  - first:
+      213: -342571002084394019
+    second: TARO v6_1_________42
+  - first:
+      213: 6358867512969748185
+    second: TARO v6_1_________43
+  - first:
+      213: 5540911546919699850
+    second: TARO v6_1_________44
+  - first:
+      213: 223713028144830545
+    second: TARO v6_1_________45
+  - first:
+      213: 1416704942440589595
+    second: TARO v6_1_________46
+  - first:
+      213: -2272655215575924204
+    second: TARO v6_1_________47
+  - first:
+      213: -819288087598151432
+    second: TARO v6_1_________48
+  - first:
+      213: -494150349629594252
+    second: TARO v6_1_________49
+  - first:
+      213: -4797393332317853185
+    second: TARO v6_1_________50
+  - first:
+      213: -429026286795879638
+    second: TARO v6_1_________51
+  - first:
+      213: -8622427578084991858
+    second: TARO v6_1_________52
+  - first:
+      213: -5594500255307576860
+    second: TARO v6_1_________53
+  - first:
+      213: 1479482469803659708
+    second: TARO v6_1_________54
+  - first:
+      213: -1248036110955428480
+    second: TARO v6_1_________55
+  - first:
+      213: 5526526418794318729
+    second: TARO v6_1_________56
+  - first:
+      213: -5146667806158548780
+    second: TARO v6_1_________57
+  - first:
+      213: -4372296732327376358
+    second: TARO v6_1_________58
+  - first:
+      213: 3338691261683326549
+    second: TARO v6_1_________59
+  - first:
+      213: 6141827603038272813
+    second: TARO v6_1_________60
+  - first:
+      213: 3779604980725470363
+    second: TARO v6_1_________61
+  - first:
+      213: -204976523835710750
+    second: TARO v6_1_________62
+  - first:
+      213: -9139469636003243220
+    second: TARO v6_1_________63
+  - first:
+      213: -2160641819524517766
+    second: TARO v6_1_________64
+  - first:
+      213: 155507791654408546
+    second: TARO v6_1_________65
+  - first:
+      213: -1552548480942311067
+    second: TARO v6_1_________66
+  - first:
+      213: 804694353045896958
+    second: TARO v6_1_________67
+  - first:
+      213: -2038689728639997023
+    second: TARO v6_1_________68
+  - first:
+      213: 3450390404489276588
+    second: TARO v6_1_________69
+  - first:
+      213: -959729926587160618
+    second: TARO v6_1_________70
+  - first:
+      213: -1623713071023942901
+    second: TARO v6_1_________71
+  - first:
+      213: 3822780351016382205
+    second: TARO v6_1_________72
+  - first:
+      213: 6453789798861038705
+    second: TARO v6_1_________73
+  - first:
+      213: 7919687981550764545
+    second: TARO v6_1_________74
+  - first:
+      213: -3450355852331316359
+    second: TARO v6_1_________75
+  - first:
+      213: -4606186837856186612
+    second: TARO v6_1_________76
+  - first:
+      213: 8499082821674594192
+    second: TARO v6_1_________77
+  - first:
+      213: 1992435350112227953
+    second: TARO v6_1_________78
+  - first:
+      213: 1848427944674642929
+    second: TARO v6_1_________79
+  - first:
+      213: 6082923341090395004
+    second: TARO v6_1_________80
+  - first:
+      213: 5261250166658718904
+    second: TARO v6_1_________81
+  - first:
+      213: 6426704632081302907
+    second: TARO v6_1_________82
+  - first:
+      213: -5186096708630153142
+    second: TARO v6_1_________83
+  - first:
+      213: 4495533459168906219
+    second: TARO v6_1_________84
+  - first:
+      213: -957021565998631941
+    second: TARO v6_1_________85
+  - first:
+      213: -4210067404786904142
+    second: TARO v6_1_________86
+  - first:
+      213: 819303992435646478
+    second: TARO v6_1_________87
+  - first:
+      213: -5967122405905781458
+    second: TARO v6_1_________88
+  - first:
+      213: 6118421331551170472
+    second: TARO v6_1_________89
+  - first:
+      213: -4306749295563707629
+    second: TARO v6_1_________90
+  - first:
+      213: -3195376805815917683
+    second: TARO v6_1_________91
+  - first:
+      213: -5517736869388120737
+    second: TARO v6_1_________92
+  - first:
+      213: -2982834636056988494
+    second: TARO v6_1_________93
+  - first:
+      213: 1568308252760109803
+    second: TARO v6_1_________94
+  - first:
+      213: -5844346461313134873
+    second: TARO v6_1_________95
+  - first:
+      213: 3839231640756814740
+    second: TARO v6_1_________96
+  - first:
+      213: 2973414554371681719
+    second: TARO v6_1_________97
+  - first:
+      213: 209535782545447080
+    second: TARO v6_1_________98
+  - first:
+      213: 2019291728358115185
+    second: TARO v6_1_________99
+  - first:
+      213: -8581842223004705551
+    second: TARO v6_1_________100
+  - first:
+      213: 5740085906566986967
+    second: TARO v6_1_________101
+  - first:
+      213: -2980499692146253390
+    second: TARO v6_1_________102
+  - first:
+      213: 6633023631015194767
+    second: TARO v6_1_________103
+  - first:
+      213: 620428668030439685
+    second: TARO v6_1_________104
+  - first:
+      213: -8387470221965802842
+    second: TARO v6_1_________105
+  - first:
+      213: -2889278679791682110
+    second: TARO v6_1_________106
+  - first:
+      213: -2252684102460912256
+    second: TARO v6_1_________107
+  - first:
+      213: -62863626570104722
+    second: TARO v6_1_________108
+  - first:
+      213: 2176268165047553679
+    second: TARO v6_1_________109
+  - first:
+      213: -1600829844263868626
+    second: TARO v6_1_________110
+  - first:
+      213: 681634382592885779
+    second: TARO v6_1_________111
+  - first:
+      213: -7885156527792334637
+    second: TARO v6_1_________112
+  - first:
+      213: -3723334675045739147
+    second: TARO v6_1_________113
+  - first:
+      213: 597983138791123171
+    second: TARO v6_1_________114
+  - first:
+      213: 2466463934074388872
+    second: TARO v6_1_________115
+  - first:
+      213: 4513414878669011055
+    second: TARO v6_1_________116
+  - first:
+      213: 8299580482187375911
+    second: TARO v6_1_________117
+  - first:
+      213: 7439438775558371256
+    second: TARO v6_1_________118
+  - first:
+      213: -259004825861430288
+    second: TARO v6_1_________119
+  - first:
+      213: 8341314928981997059
+    second: TARO v6_1_________120
+  - first:
+      213: -6284626197418716366
+    second: TARO v6_1_________121
+  - first:
+      213: -6330138541986227400
+    second: TARO v6_1_________122
+  - first:
+      213: 2937293590434215001
+    second: TARO v6_1_________123
+  - first:
+      213: -5922266409105189159
+    second: TARO v6_1_________124
+  - first:
+      213: 6229248238540959783
+    second: TARO v6_1_________125
+  - first:
+      213: 4402903552402021942
+    second: TARO v6_1_________126
+  - first:
+      213: -5052719036351921213
+    second: TARO v6_1_________127
+  - first:
+      213: 6214174931121287503
+    second: TARO v6_1_________128
+  - first:
+      213: -209980356543646201
+    second: TARO v6_1_________129
+  - first:
+      213: -5768778081583986907
+    second: TARO v6_1_________130
+  - first:
+      213: -2548345294581069397
+    second: TARO v6_1_________131
+  - first:
+      213: -5293055868889083251
+    second: TARO v6_1_________132
+  - first:
+      213: -5488900779416527863
+    second: TARO v6_1_________133
+  - first:
+      213: 6857053150212855089
+    second: TARO v6_1_________134
+  - first:
+      213: 8695953886792254352
+    second: TARO v6_1_________135
+  - first:
+      213: -4406180785677073618
+    second: TARO v6_1_________136
+  - first:
+      213: -3385226967889532727
+    second: TARO v6_1_________137
+  - first:
+      213: 1095145080863349792
+    second: TARO v6_1_________138
+  - first:
+      213: -5689345179073965393
+    second: TARO v6_1_________139
+  - first:
+      213: 7449851626556768945
+    second: TARO v6_1_________140
+  - first:
+      213: 6334033851318593468
+    second: TARO v6_1_________141
+  - first:
+      213: 7759162482488858653
+    second: TARO v6_1_________142
+  - first:
+      213: -1113446231373663460
+    second: TARO v6_1_________143
+  - first:
+      213: 2965676614504876264
+    second: TARO v6_1_________144
+  - first:
+      213: -6343482178297763267
+    second: TARO v6_1_________145
+  - first:
+      213: -3886679979530398972
+    second: TARO v6_1_________146
+  - first:
+      213: 6096339959124410950
+    second: TARO v6_1_________147
+  - first:
+      213: 2234739189288907592
+    second: TARO v6_1_________148
+  - first:
+      213: 3754330453944209130
+    second: TARO v6_1_________149
+  - first:
+      213: -7266162226111071884
+    second: TARO v6_1_________150
+  - first:
+      213: -4507745653481468150
+    second: TARO v6_1_________151
+  - first:
+      213: -846256334551152143
+    second: TARO v6_1_________152
+  - first:
+      213: 3097960101520217082
+    second: TARO v6_1_________153
+  - first:
+      213: 3977818376703762900
+    second: TARO v6_1_________154
+  - first:
+      213: -6032786682569449010
+    second: TARO v6_1_________155
+  - first:
+      213: -6891160121063537219
+    second: TARO v6_1_________156
+  - first:
+      213: -4664728898791620052
+    second: TARO v6_1_________157
+  - first:
+      213: 5981785832754429633
+    second: TARO v6_1_________158
+  - first:
+      213: -6357923186648676218
+    second: TARO v6_1_________159
+  - first:
+      213: 3265086947858113990
+    second: TARO v6_1_________160
+  - first:
+      213: -4845680243479432637
+    second: TARO v6_1_________161
+  - first:
+      213: -1155641872032176572
+    second: TARO v6_1_________162
+  - first:
+      213: 62717410989534930
+    second: TARO v6_1_________163
+  - first:
+      213: 6924411291639940171
+    second: TARO v6_1_________164
+  - first:
+      213: 3727023242294948665
+    second: TARO v6_1_________165
+  - first:
+      213: -5198187820779573646
+    second: TARO v6_1_________166
+  - first:
+      213: -5202069861871302899
+    second: TARO v6_1_________167
+  - first:
+      213: -4998673608270777874
+    second: TARO v6_1_________168
+  - first:
+      213: -2171812610959692550
+    second: TARO v6_1_________169
+  - first:
+      213: -7105695644885833070
+    second: TARO v6_1_________170
+  - first:
+      213: -7766604952648512502
+    second: TARO v6_1_________171
+  - first:
+      213: 4121520983170550783
+    second: TARO v6_1_________172
+  - first:
+      213: -5080110807957679394
+    second: TARO v6_1_________173
+  - first:
+      213: -4747462733595648006
+    second: TARO v6_1_________174
+  - first:
+      213: -4419829324210514745
+    second: TARO v6_1_________175
+  - first:
+      213: -7517574192993965315
+    second: TARO v6_1_________176
+  - first:
+      213: -5350736518139589191
+    second: TARO v6_1_________177
+  - first:
+      213: -931767108281905190
+    second: TARO v6_1_________178
+  - first:
+      213: -5078158413588553490
+    second: TARO v6_1_________179
+  - first:
+      213: -6494278133843483612
+    second: TARO v6_1_________180
+  - first:
+      213: -1409905974263198261
+    second: TARO v6_1_________181
+  - first:
+      213: -2184842945343760133
+    second: TARO v6_1_________182
+  - first:
+      213: 3490488871473486414
+    second: TARO v6_1_________183
+  - first:
+      213: -4026335833361230363
+    second: TARO v6_1_________184
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 72
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 8192
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WindowsStoreApps
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: TARO v6_1_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1500
+        width: 220
+        height: 300
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bbf2806f0e119e240b8e80cda78fb424
+      internalID: 1757440445
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TARO v6_1_1
+      rect:
+        serializedVersion: 2
+        x: 220
+        y: 1500
+        width: 220
+        height: 300
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: da616307d6a46aa4589c964345680e46
+      internalID: 406668745
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TARO v6_1_2
+      rect:
+        serializedVersion: 2
+        x: 440
+        y: 1500
+        width: 220
+        height: 300
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: dd11731d5394ae042b319023d4bd8d6e
+      internalID: -2082922853
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TARO v6_1_3
+      rect:
+        serializedVersion: 2
+        x: 660
+        y: 1500
+        width: 220
+        height: 300
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5135fd16699ec434b91c9acf6df12af8
+      internalID: 69877654
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TARO v6_1_4
+      rect:
+        serializedVersion: 2
+        x: 880
+        y: 1500
+        width: 220
+        height: 300
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2727e6043121e194bba21290974a59d7
+      internalID: -998781345
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TARO v6_1_5
+      rect:
+        serializedVersion: 2
+        x: 1100
+        y: 1500
+        width: 220
+        height: 300
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2ffde9bce8fa44f4cac286dda76b9f98
+      internalID: 1945133570
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TARO v6_1_6
+      rect:
+        serializedVersion: 2
+        x: 1320
+        y: 1500
+        width: 220
+        height: 300
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f0eb6b3a4a19834479f2dddd1f073840
+      internalID: 1989460813
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TARO v6_1_7
+      rect:
+        serializedVersion: 2
+        x: 1540
+        y: 1500
+        width: 220
+        height: 300
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3b08390c41c42db42928ecc55c4afca3
+      internalID: -1977457036
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TARO v6_1_8
+      rect:
+        serializedVersion: 2
+        x: 1760
+        y: 1500
+        width: 220
+        height: 300
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0d2609bd03115e64f89bfaf021ffd6d8
+      internalID: 340383857
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TARO v6_1_9
+      rect:
+        serializedVersion: 2
+        x: 1980
+        y: 1500
+        width: 220
+        height: 300
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4105a2759a3284c4f9bcdea8663607c7
+      internalID: -1518947912
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TARO v6_1_10
+      rect:
+        serializedVersion: 2
+        x: 2200
+        y: 1500
+        width: 220
+        height: 300
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7b1ab0f3b5c4f1e459082fad3edbcf47
+      internalID: 1629427042
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TARO v6_1_11
+      rect:
+        serializedVersion: 2
+        x: 2420
+        y: 1500
+        width: 220
+        height: 300
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d200cc2b544c0024c9179b0abc8d6a71
+      internalID: -764073653
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TARO v6_1_12
+      rect:
+        serializedVersion: 2
+        x: 2640
+        y: 1500
+        width: 220
+        height: 300
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e451ee6a314f32e48ac185ad6ea1d4df
+      internalID: 990178963
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TARO v6_1_13
+      rect:
+        serializedVersion: 2
+        x: 2860
+        y: 1500
+        width: 220
+        height: 300
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6b80ab4c624cee041a5928b25cb8d8e9
+      internalID: 1871138944
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TARO v6_1_14
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1200
+        width: 220
+        height: 300
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 32526b13d28ee924da9d895d4bc2c921
+      internalID: -225961033
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TARO v6_1_15
+      rect:
+        serializedVersion: 2
+        x: 220
+        y: 1200
+        width: 220
+        height: 300
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 68aa0a4ef48aa2f4ba8bcfd78d1fe52b
+      internalID: 16319414
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TARO v6_1_16
+      rect:
+        serializedVersion: 2
+        x: 440
+        y: 1200
+        width: 220
+        height: 300
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a8eca347d8c302c41ad658bda60c72c1
+      internalID: -1435289712
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TARO v6_1_17
+      rect:
+        serializedVersion: 2
+        x: 660
+        y: 1200
+        width: 220
+        height: 300
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b6683699f9c34fe4597de1fbd969c89a
+      internalID: -1734417668
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TARO v6_1_18
+      rect:
+        serializedVersion: 2
+        x: 880
+        y: 1200
+        width: 220
+        height: 300
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 28960db2faddf5248afd1e30a92ed65a
+      internalID: 676035039
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TARO v6_1_19
+      rect:
+        serializedVersion: 2
+        x: 1100
+        y: 1200
+        width: 220
+        height: 300
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f0d715b4540ff1b45b1d441682f82d86
+      internalID: -468192745
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TARO v6_1_20
+      rect:
+        serializedVersion: 2
+        x: 1320
+        y: 1200
+        width: 220
+        height: 300
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 72818989f088424438d6f5b06d4e3db0
+      internalID: 572550509
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TARO v6_1_21
+      rect:
+        serializedVersion: 2
+        x: 1540
+        y: 1200
+        width: 220
+        height: 300
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0ffbb65cb719e3c40889fa101b7104bc
+      internalID: -1378749262
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TARO v6_1_22
+      rect:
+        serializedVersion: 2
+        x: 1760
+        y: 1200
+        width: 220
+        height: 300
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5ffba4f337ff38f439215271e578c45d
+      internalID: 418805419
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TARO v6_1_23
+      rect:
+        serializedVersion: 2
+        x: 1980
+        y: 1200
+        width: 220
+        height: 300
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 54647c71f3f15ef42ba7c172d9d744d5
+      internalID: 224375833
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TARO v6_1_24
+      rect:
+        serializedVersion: 2
+        x: 2200
+        y: 1200
+        width: 220
+        height: 300
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: db72f6746b85c6346ae39682e8677156
+      internalID: 1908736015
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TARO v6_1_25
+      rect:
+        serializedVersion: 2
+        x: 2420
+        y: 1200
+        width: 220
+        height: 300
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cd1a949d0d641114f8872e411e9abc7b
+      internalID: -521099258
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TARO v6_1_26
+      rect:
+        serializedVersion: 2
+        x: 2640
+        y: 1200
+        width: 220
+        height: 300
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 56b33aec8ff62a845a2ac2aa82c5afbc
+      internalID: 842795016
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TARO v6_1_27
+      rect:
+        serializedVersion: 2
+        x: 2860
+        y: 1200
+        width: 220
+        height: 300
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 600aed5f2c8e02845a4c96d25da87c6d
+      internalID: -1103556048
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TARO v6_1_28
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 900
+        width: 220
+        height: 300
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7474d73b18c530847b16bbf3ac006c36
+      internalID: -50306453
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TARO v6_1_29
+      rect:
+        serializedVersion: 2
+        x: 220
+        y: 900
+        width: 220
+        height: 300
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e7abe25a0aac13345945cea6e7f26c66
+      internalID: -1775233759
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TARO v6_1_30
+      rect:
+        serializedVersion: 2
+        x: 440
+        y: 900
+        width: 220
+        height: 300
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d4a9802fc1ec8514a90ca676a1014a93
+      internalID: 1519578229
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TARO v6_1_31
+      rect:
+        serializedVersion: 2
+        x: 660
+        y: 900
+        width: 220
+        height: 300
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ff60b24baeb2b534191d76944ce51fef
+      internalID: -1551390720
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TARO v6_1_32
+      rect:
+        serializedVersion: 2
+        x: 880
+        y: 900
+        width: 220
+        height: 300
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8cc484c4d95fef94e836e2015e9b35a2
+      internalID: 707749974
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TARO v6_1_33
+      rect:
+        serializedVersion: 2
+        x: 1100
+        y: 900
+        width: 220
+        height: 300
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 533a6528c9b617147b329889005b4f22
+      internalID: 1778110438
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TARO v6_1_34
+      rect:
+        serializedVersion: 2
+        x: 1320
+        y: 900
+        width: 220
+        height: 300
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d7ae5de0a08bf3742801049f12c8acd3
+      internalID: 32791184
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TARO v6_1_35
+      rect:
+        serializedVersion: 2
+        x: 1540
+        y: 900
+        width: 220
+        height: 300
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0870ef39f8ac4db4ab01baf938c79827
+      internalID: -631841626
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TARO v6_1_36
+      rect:
+        serializedVersion: 2
+        x: 1760
+        y: 900
+        width: 220
+        height: 300
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f53e0bcfa1a4bb941b936afa3ebbc713
+      internalID: 1529290583
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TARO v6_1_37
+      rect:
+        serializedVersion: 2
+        x: 1980
+        y: 900
+        width: 220
+        height: 300
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 502f3a91a694b4a498cb6ba7a5bdae68
+      internalID: -1034125004
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TARO v6_1_38
+      rect:
+        serializedVersion: 2
+        x: 2200
+        y: 900
+        width: 220
+        height: 300
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4c6935d1c92e80a4aa18e3f8b7874927
+      internalID: -1019713791
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TARO v6_1_39
+      rect:
+        serializedVersion: 2
+        x: 2420
+        y: 900
+        width: 220
+        height: 300
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bd625bb8501cd03469b993f0192279e0
+      internalID: -1382713115
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TARO v6_1_40
+      rect:
+        serializedVersion: 2
+        x: 2640
+        y: 900
+        width: 220
+        height: 300
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0833a79437d8cea4a9e045eb4968a619
+      internalID: -401554435
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TARO v6_1_41
+      rect:
+        serializedVersion: 2
+        x: 2860
+        y: 900
+        width: 220
+        height: 300
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8789babd15debb840b3d45feb5151cb4
+      internalID: 368338970
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TARO v6_1_42
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 600
+        width: 220
+        height: 300
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1e00e249a722f85408c158829073a977
+      internalID: -700329434
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TARO v6_1_43
+      rect:
+        serializedVersion: 2
+        x: 220
+        y: 600
+        width: 220
+        height: 300
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a9116ba35ec1a7b47b86d402a22bb1a1
+      internalID: 310197478
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TARO v6_1_44
+      rect:
+        serializedVersion: 2
+        x: 440
+        y: 600
+        width: 220
+        height: 300
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9ffea205c9ac91f4ca8192daa67dc6f5
+      internalID: -49340065
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TARO v6_1_45
+      rect:
+        serializedVersion: 2
+        x: 660
+        y: 600
+        width: 220
+        height: 300
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b256cdcd0816be840bdf86b9508d303d
+      internalID: -1773450318
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TARO v6_1_46
+      rect:
+        serializedVersion: 2
+        x: 880
+        y: 600
+        width: 220
+        height: 300
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ac205a873a3601c4ca8fd9b1fb172b9d
+      internalID: -1605600910
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TARO v6_1_47
+      rect:
+        serializedVersion: 2
+        x: 1100
+        y: 600
+        width: 220
+        height: 300
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 081a44acd514a034d8d581368efa18f3
+      internalID: -925448628
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TARO v6_1_48
+      rect:
+        serializedVersion: 2
+        x: 1320
+        y: 600
+        width: 220
+        height: 300
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: af66e179fdf27e346bd5fee816071ddf
+      internalID: -2100755886
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TARO v6_1_49
+      rect:
+        serializedVersion: 2
+        x: 1540
+        y: 600
+        width: 220
+        height: 300
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 27e6c0e101795f04bb7aefeff18d9787
+      internalID: 1607333386
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TARO v6_1_50
+      rect:
+        serializedVersion: 2
+        x: 1760
+        y: 600
+        width: 220
+        height: 300
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 91a74d9fbfc2b1f4ea21e69715b5a9dd
+      internalID: -724276295
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TARO v6_1_51
+      rect:
+        serializedVersion: 2
+        x: 1980
+        y: 600
+        width: 220
+        height: 300
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a2be575b906852140b80e8ff30bcfd35
+      internalID: 651776784
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TARO v6_1_52
+      rect:
+        serializedVersion: 2
+        x: 2200
+        y: 600
+        width: 220
+        height: 300
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0a147997bd9fa2842abd1269e6ff071b
+      internalID: -1908389353
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TARO v6_1_53
+      rect:
+        serializedVersion: 2
+        x: 2420
+        y: 600
+        width: 220
+        height: 300
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6e6a0020a7b576047888ec1f7ac452fd
+      internalID: 1502598208
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TARO v6_1_54
+      rect:
+        serializedVersion: 2
+        x: 2640
+        y: 600
+        width: 220
+        height: 300
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3e08ee129e495d94ba2721fd57fa3c5c
+      internalID: -683470996
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TARO v6_1_55
+      rect:
+        serializedVersion: 2
+        x: 2860
+        y: 600
+        width: 220
+        height: 300
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: dc6425b3c043d0946ba7ec5777f4d3e8
+      internalID: -664344228
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TARO v6_1_56
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 300
+        width: 220
+        height: 300
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8c51d128da75b254b844a1d395a64b95
+      internalID: -1919704805
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TARO v6_1_57
+      rect:
+        serializedVersion: 2
+        x: 220
+        y: 300
+        width: 220
+        height: 300
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 371cd3d060bedad4e9f02a6fb058ef13
+      internalID: -423313492
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TARO v6_1_58
+      rect:
+        serializedVersion: 2
+        x: 440
+        y: 300
+        width: 220
+        height: 300
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 502971485df7db448a2322630089f91f
+      internalID: -167912004
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TARO v6_1_59
+      rect:
+        serializedVersion: 2
+        x: 660
+        y: 300
+        width: 220
+        height: 300
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 36ebf9c7db2a91d4d804fcd3822afc9d
+      internalID: 899386587
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TARO v6_1_60
+      rect:
+        serializedVersion: 2
+        x: 880
+        y: 300
+        width: 220
+        height: 300
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c4df71f9cd48de44fb681930bfa63c30
+      internalID: -1187187000
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TARO v6_1_61
+      rect:
+        serializedVersion: 2
+        x: 1100
+        y: 300
+        width: 220
+        height: 300
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 34f23ced3d92f744cb6b07f01c780312
+      internalID: 899814905
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TARO v6_1_62
+      rect:
+        serializedVersion: 2
+        x: 1320
+        y: 300
+        width: 220
+        height: 300
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b07da44917bf5c14aa6a82c07883bdbd
+      internalID: 250719451
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TARO v6_1_63
+      rect:
+        serializedVersion: 2
+        x: 1540
+        y: 300
+        width: 220
+        height: 300
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d93f92b26c44f4240a73ccf8f146842b
+      internalID: 1285151976
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TARO v6_1_64
+      rect:
+        serializedVersion: 2
+        x: 1760
+        y: 300
+        width: 220
+        height: 300
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6f5748a426eeac3428ae281ba0233c18
+      internalID: -1666872292
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TARO v6_1_65
+      rect:
+        serializedVersion: 2
+        x: 1980
+        y: 300
+        width: 220
+        height: 300
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3d292b7c1219d5248b7d14e62590b666
+      internalID: -1620403396
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TARO v6_1_66
+      rect:
+        serializedVersion: 2
+        x: 2200
+        y: 300
+        width: 220
+        height: 300
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fa4622c5377407e409b96bc50d126115
+      internalID: 1842941840
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TARO v6_1_67
+      rect:
+        serializedVersion: 2
+        x: 2420
+        y: 300
+        width: 220
+        height: 300
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5673a84fe94c60c49b30d7f5feecb138
+      internalID: 1640296557
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TARO v6_1_68
+      rect:
+        serializedVersion: 2
+        x: 2640
+        y: 300
+        width: 220
+        height: 300
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 67b30518ad8da57428d198ef67ad4e85
+      internalID: 1750066216
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TARO v6_1_69
+      rect:
+        serializedVersion: 2
+        x: 2860
+        y: 300
+        width: 220
+        height: 300
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a04d4f9d0d3745a45b895a4bf0847ffb
+      internalID: -489973348
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TARO v6_1_70
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 220
+        height: 300
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 67ff7a23a14cfc6498183368644ebb80
+      internalID: 1592721343
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TARO v6_1_71
+      rect:
+        serializedVersion: 2
+        x: 220
+        y: 0
+        width: 220
+        height: 300
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1aab369fb3aa3cc4eae9dcc335690ff3
+      internalID: -1726484701
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TARO v6_1_72
+      rect:
+        serializedVersion: 2
+        x: 440
+        y: 0
+        width: 220
+        height: 300
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 28004fd63b09550448f68499ba3cebc2
+      internalID: 1341852406
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TARO v6_1_73
+      rect:
+        serializedVersion: 2
+        x: 660
+        y: 0
+        width: 220
+        height: 300
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b679400d2f85afd49bac96a1eb032313
+      internalID: -1673750018
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TARO v6_1_74
+      rect:
+        serializedVersion: 2
+        x: 880
+        y: 0
+        width: 220
+        height: 300
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 828fb111788795948a4ec6e7349fec6d
+      internalID: 154757548
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TARO v6_1_75
+      rect:
+        serializedVersion: 2
+        x: 1100
+        y: 0
+        width: 220
+        height: 300
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2809be26c613ce84b88d8c319ea28141
+      internalID: 52403736
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TARO v6_1_76
+      rect:
+        serializedVersion: 2
+        x: 1320
+        y: 0
+        width: 220
+        height: 300
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b909c7d82011fda49a92f067a1bee942
+      internalID: -1979189174
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TARO v6_1_77
+      rect:
+        serializedVersion: 2
+        x: 1540
+        y: 0
+        width: 220
+        height: 300
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bb582b2454bbf924288b39270160f007
+      internalID: 1694853920
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 97be7d4a9e0e4ec47853f1436df04b54
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries:
+      - key: SpriteEditor.SliceSettings
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":14.0,"y":6.0},"gridSpriteSize":{"x":220.0,"y":300.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.5},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":0,"pivotUnitMode":0,"slicingType":2,"keepEmptyRects":false,"isAlternate":false}'
+    nameFileIdTable:
+      TARO v6_1_0: 1757440445
+      TARO v6_1_1: 406668745
+      TARO v6_1_10: 1629427042
+      TARO v6_1_11: -764073653
+      TARO v6_1_12: 990178963
+      TARO v6_1_13: 1871138944
+      TARO v6_1_14: -225961033
+      TARO v6_1_15: 16319414
+      TARO v6_1_16: -1435289712
+      TARO v6_1_17: -1734417668
+      TARO v6_1_18: 676035039
+      TARO v6_1_19: -468192745
+      TARO v6_1_2: -2082922853
+      TARO v6_1_20: 572550509
+      TARO v6_1_21: -1378749262
+      TARO v6_1_22: 418805419
+      TARO v6_1_23: 224375833
+      TARO v6_1_24: 1908736015
+      TARO v6_1_25: -521099258
+      TARO v6_1_26: 842795016
+      TARO v6_1_27: -1103556048
+      TARO v6_1_28: -50306453
+      TARO v6_1_29: -1775233759
+      TARO v6_1_3: 69877654
+      TARO v6_1_30: 1519578229
+      TARO v6_1_31: -1551390720
+      TARO v6_1_32: 707749974
+      TARO v6_1_33: 1778110438
+      TARO v6_1_34: 32791184
+      TARO v6_1_35: -631841626
+      TARO v6_1_36: 1529290583
+      TARO v6_1_37: -1034125004
+      TARO v6_1_38: -1019713791
+      TARO v6_1_39: -1382713115
+      TARO v6_1_4: -998781345
+      TARO v6_1_40: -401554435
+      TARO v6_1_41: 368338970
+      TARO v6_1_42: -700329434
+      TARO v6_1_43: 310197478
+      TARO v6_1_44: -49340065
+      TARO v6_1_45: -1773450318
+      TARO v6_1_46: -1605600910
+      TARO v6_1_47: -925448628
+      TARO v6_1_48: -2100755886
+      TARO v6_1_49: 1607333386
+      TARO v6_1_5: 1945133570
+      TARO v6_1_50: -724276295
+      TARO v6_1_51: 651776784
+      TARO v6_1_52: -1908389353
+      TARO v6_1_53: 1502598208
+      TARO v6_1_54: -683470996
+      TARO v6_1_55: -664344228
+      TARO v6_1_56: -1919704805
+      TARO v6_1_57: -423313492
+      TARO v6_1_58: -167912004
+      TARO v6_1_59: 899386587
+      TARO v6_1_6: 1989460813
+      TARO v6_1_60: -1187187000
+      TARO v6_1_61: 899814905
+      TARO v6_1_62: 250719451
+      TARO v6_1_63: 1285151976
+      TARO v6_1_64: -1666872292
+      TARO v6_1_65: -1620403396
+      TARO v6_1_66: 1842941840
+      TARO v6_1_67: 1640296557
+      TARO v6_1_68: 1750066216
+      TARO v6_1_69: -489973348
+      TARO v6_1_7: -1977457036
+      TARO v6_1_70: 1592721343
+      TARO v6_1_71: -1726484701
+      TARO v6_1_72: 1341852406
+      TARO v6_1_73: -1673750018
+      TARO v6_1_74: 154757548
+      TARO v6_1_75: 52403736
+      TARO v6_1_76: -1979189174
+      TARO v6_1_77: 1694853920
+      TARO v6_1_78: -1659858938
+      TARO v6_1_8: 340383857
+      TARO v6_1_9: -1518947912
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

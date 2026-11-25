@@ -7,79 +7,14 @@
         false,
         false
     ],
-    "idSave": 1116,
-    "GoldCoins": 31000050,
-    "tilesID": "Euro",
-    "deskID": "ClassicDesk",
-    "Difficulty": 0,
+    "idSave": 1131,
+    "GoldCoins": 30000000,
+    "tilesID": "Taro",
+    "deskID": "Fish",
+    "Difficulty": 1,
     "GameMode": 0,
     "GoldMedals": 0,
     "SilverMedals": 0,
     "BronzeMedals": 0,
-    "LevelStars": [
-        {
-            "ID": "Butterfly",
-            "medalCount": 2
-        },
-        {
-            "ID": "Cat",
-            "medalCount": 2
-        },
-        {
-            "ID": "ClassicDeskAlter",
-            "medalCount": 2
-        },
-        {
-            "ID": "ClassicDesk",
-            "medalCount": 2
-        },
-        {
-            "ID": "Duck",
-            "medalCount": 2
-        },
-        {
-            "ID": "Elefant",
-            "medalCount": 2
-        },
-        {
-            "ID": "Fish",
-            "medalCount": 2
-        },
-        {
-            "ID": "Flower",
-            "medalCount": 2
-        },
-        {
-            "ID": "Kiwi",
-            "medalCount": 2
-        },
-        {
-            "ID": "Plane",
-            "medalCount": 2
-        },
-        {
-            "ID": "Rabbit",
-            "medalCount": 2
-        },
-        {
-            "ID": "Train",
-            "medalCount": 2
-        },
-        {
-            "ID": "Castle",
-            "medalCount": 2
-        },
-        {
-            "ID": "Mountain",
-            "medalCount": 2
-        },
-        {
-            "ID": "Wall",
-            "medalCount": 2
-        },
-        {
-            "ID": "TheCube",
-            "medalCount": 2
-        }
-    ]
+    "LevelStars": []
 }

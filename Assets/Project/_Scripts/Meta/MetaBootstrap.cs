@@ -32,12 +32,12 @@ public class MetaBootstrap : MonoBehaviour
         settings.Initialize();
         
         LoadPlayerData();
-        
-        unlocksManager.Initialize(player);
-
 #if Cheats
         cheats.Initialize(player);
 #endif
+        
+        unlocksManager.Initialize(player);
+
 #if IS_YANDEX
         YG2.GameReadyAPI();
 #endif
