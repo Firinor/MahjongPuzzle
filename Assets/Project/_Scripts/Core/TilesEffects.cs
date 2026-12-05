@@ -53,6 +53,13 @@ public class TilesEffects : MonoBehaviour
     private IEnumerator FlyTilesCoroutine(MajhongTileView tile1, MajhongTileView tile2,
         int scores, Action callback)
     {
+        Debug.LogWarning("start coroutine anim fly. ADS: "+ FirYG2Service.instance.IsNowAdsShow);
+        
+#if IS_YANDEX
+        FirYG2Service.instance.CheckTimerAd();
+        yield return new WaitUntil(() => !FirYG2Service.instance.IsNowAdsShow);
+#endif
+        
         SoundManager.Instance.PlayTileStartCollide(tile2.transform.position);
         Vector3 tile1StartPoint = tile1.transform.position;
         Vector3 tile2StartPoint = tile2.transform.position;

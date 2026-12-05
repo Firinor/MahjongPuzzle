@@ -400,9 +400,11 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::FirYandexService.YandexInternADSButtons
   buttons:
   - {fileID: 2239636051237845601}
-  - {fileID: 1003039720}
-  - {fileID: 1835009418}
   - {fileID: 973410467}
+  easyModeButtons:
+  - {fileID: 1835009418}
+  hardModeButtons:
+  - {fileID: 555563409}
 --- !u!1 &104786318
 GameObject:
   m_ObjectHideFlags: 0
@@ -9049,6 +9051,7 @@ MonoBehaviour:
   rulesManager: {fileID: 180524335}
   cameraMover: {fileID: 857595867}
   spells: {fileID: 1736813613}
+  ADSButtons: {fileID: 94897060}
   inputHolder: {fileID: 997057379}
   cameraStartPosition: {fileID: 519420033}
   tileStartAnimationPoint: {fileID: 26950910}

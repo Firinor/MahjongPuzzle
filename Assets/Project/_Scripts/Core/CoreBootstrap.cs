@@ -25,6 +25,8 @@ public class CoreBootstrap : MonoBehaviour
     [SerializeField] 
     private SpellManager spells;
     [SerializeField] 
+    private ADSButtons ADSButtons;
+    [SerializeField] 
     private PlayerInputHolder inputHolder;
     [SerializeField] 
     private CameraStartPosition cameraStartPosition;
@@ -64,7 +66,9 @@ public class CoreBootstrap : MonoBehaviour
         spells.Initialize(player);
         cameraMover.Initialize();
         cameraStartPosition.Initialize(player);
-        if (player.Difficulty > 2)
+        bool isHardMode = player.Difficulty > 2;
+        ADSButtons.Initialize(isHardMode);
+        if (isHardMode)
         {
             BackgroundImage.color = HardColor;
             Camera.main!.backgroundColor = HardColor;
@@ -201,6 +205,11 @@ public class CoreBootstrap : MonoBehaviour
     
     private IEnumerator DeckInitialize(List<MajhongTileView> listTiles)
     {
+        Debug.LogError(1);
+        yield return null;
+        Debug.LogError(2);
+        yield return new WaitUntil(() => !ADSButtons.isAdsNow);
+        Debug.LogError(3);
         startSignal = false;
         
         rulesManager.UnselectTile();
@@ -212,7 +221,8 @@ public class CoreBootstrap : MonoBehaviour
         }
 
         yield return null;
-
+        Debug.LogError(4);
+        
         List<MajhongTileView> tilesToSpawn;
         int fallbackIndexer = 0;
         do {

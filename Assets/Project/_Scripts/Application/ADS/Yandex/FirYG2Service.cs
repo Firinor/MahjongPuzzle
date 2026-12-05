@@ -13,8 +13,11 @@ public class FirYG2Service : MonoBehaviour
     [SerializeField] private float Timer;
     
     private Coroutine timerAdShowCoroutine;
-    private Button[] buttons;
-    
+    private Button[] buttons;//Do not assign a button to shuffle the table with chips here. Due to the coroutine in Yandex, the game crashes.
+
+    private bool isNowAdsShow;
+    public bool IsNowAdsShow => isNowAdsShow;
+
 #if IS_YANDEX
     private void Awake()
     {
@@ -26,14 +29,13 @@ public class FirYG2Service : MonoBehaviour
         YG2.onPurchaseSuccess += SuccessPurchased;
         YG2.onAdvNotification += PauseGame;
         YG2.onCloseAnyAdv  += UnpauseGame;
+        YG2.onCloseAnyAdv += ResetAdsFlag;
+        YG2.onErrorAnyAdv += ResetAdsFlag;
     }
     
     private void PauseGame() => YG2.PauseGame(true);
     private void UnpauseGame() => YG2.PauseGame(false);
-    public void Initialize()
-    {
-        YG2.GameReadyAPI();
-    }
+    private void ResetAdsFlag() => isNowAdsShow = false;
 
     public void SetButtons(Button[] _buttons)
     {
@@ -66,11 +68,17 @@ public class FirYG2Service : MonoBehaviour
         if (!AdReady()) 
             return;
 
+        isNowAdsShow = true;
         YG2.InterstitialAdvShow();
     }
 
     public bool AdReady()
     {
+        if (isNowAdsShow)
+        {
+            Debug.LogError("doble ads!");
+            return false;
+        }
         return YG2.isTimerAdvCompleted && !YG2.nowAdsShow;
     }
 
@@ -122,6 +130,8 @@ public class FirYG2Service : MonoBehaviour
         YG2.onPurchaseSuccess -= SuccessPurchased;
         YG2.onAdvNotification -= PauseGame;
         YG2.onCloseAnyAdv  -= UnpauseGame;
+        YG2.onCloseAnyAdv -= ResetAdsFlag;
+        YG2.onErrorAnyAdv -= ResetAdsFlag;
     }
 #else
     private void Awake()
