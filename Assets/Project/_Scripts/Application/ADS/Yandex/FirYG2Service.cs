@@ -28,14 +28,18 @@ public class FirYG2Service : MonoBehaviour
         
         YG2.onPurchaseSuccess += SuccessPurchased;
         YG2.onAdvNotification += PauseGame;
-        YG2.onCloseAnyAdv  += UnpauseGame;
+        YG2.onCloseAnyAdv += UnpauseGame;
         YG2.onCloseAnyAdv += ResetAdsFlag;
         YG2.onErrorAnyAdv += ResetAdsFlag;
     }
     
     private void PauseGame() => YG2.PauseGame(true);
     private void UnpauseGame() => YG2.PauseGame(false);
-    private void ResetAdsFlag() => isNowAdsShow = false;
+    private void ResetAdsFlag()
+    {
+        Debug.LogError("ResetAdsFlag Event");
+        isNowAdsShow = false;
+    }
 
     public void SetButtons(Button[] _buttons)
     {
@@ -57,6 +61,11 @@ public class FirYG2Service : MonoBehaviour
     
     private void Update()
     {
+        if (isNowAdsShow)
+        {
+            Debug.LogError("ResetAdsFlag Update");
+            isNowAdsShow = false;
+        }
         Timer = YG2.timerInterAdv;
     }
     

@@ -84,6 +84,7 @@ public class CoreBootstrap : MonoBehaviour
     
     private List<MajhongTileView> EmptyDesk()
     {
+        Debug.LogWarning("EmptyDesk1");
         List<Sprite> listTiles = new(desk.TilesPositions.Count);
         List<int> possibleTiles = FillListWhisTiles();
         List<int> copyTiles = new List<int>(possibleTiles);
@@ -97,6 +98,8 @@ public class CoreBootstrap : MonoBehaviour
             listTiles.Add(tileData.Tiles[randomTile]);
         }
 
+        Debug.LogWarning("EmptyDesk2");
+        
         //Empty Desk
         List<MajhongTileView> tilesView = new();
         Dictionary<MajhongTileView, DeckTile> dictionaryViewTile = new();
@@ -117,6 +120,8 @@ public class CoreBootstrap : MonoBehaviour
             dictionaryViewTile.Add(tile, deckTile);
             dictionaryTileView.Add(deckTile.position, tile);
         }
+        
+        Debug.LogWarning("EmptyDesk3");
         
         foreach(MajhongTileView tileView in tilesView)
         {
@@ -144,6 +149,7 @@ public class CoreBootstrap : MonoBehaviour
                     tileView.RightNeighbors.Add(dictionaryTileView[tile]);
             }
         }
+        Debug.LogWarning("EmptyDesk4");
         
         return tilesView;
     }
@@ -190,6 +196,7 @@ public class CoreBootstrap : MonoBehaviour
 
     public void Shuffle()
     {
+        Debug.LogError("Shuffle");
         if(player.Difficulty < 3)
             StartCoroutine(DeckInitialize(pool.GetAll()));
         else
@@ -205,27 +212,24 @@ public class CoreBootstrap : MonoBehaviour
     
     private IEnumerator DeckInitialize(List<MajhongTileView> listTiles)
     {
-        Debug.LogError(1);
-        yield return null;
-        Debug.LogError(2);
-        yield return new WaitUntil(() => !ADSButtons.isAdsNow);
-        Debug.LogError(3);
+        Debug.LogError("DeckInitialize");
         startSignal = false;
-        
+        Debug.LogError("rulesManager.UnselectTile");
         rulesManager.UnselectTile();
+        Debug.LogError("spells.DisableShuffle");
         spells.DisableShuffle();
-        
+        Debug.LogError("foreach (var tile in listTiles)");
         foreach (var tile in listTiles)
         {
             tile.isHint = false;
         }
-
+        Debug.LogError("yield return null");
         yield return null;
-        Debug.LogError(4);
-        
+        Debug.LogError("Before");
         List<MajhongTileView> tilesToSpawn;
         int fallbackIndexer = 0;
         do {
+            Debug.LogError("next shuffle");
             tilesToSpawn = (player.Difficulty) switch
             {
                 0 => DifficultyShuffle.ShuffleEasy(listTiles),
@@ -235,9 +239,10 @@ public class CoreBootstrap : MonoBehaviour
                 _ => DifficultyShuffle.ShuffleNormal(listTiles),
             };
             fallbackIndexer++;
+            Debug.LogError("fallbackIndexer:" + fallbackIndexer);
         } 
         while (!rulesManager.IsHasPairs(out int pairs) && fallbackIndexer < 10);
-
+        Debug.LogError("After");
 
         //Animations
         tilesToSpawn = tilesToSpawn
@@ -245,7 +250,7 @@ public class CoreBootstrap : MonoBehaviour
             .ThenByDescending(t => (int)(t.transform.position.y*10))
             .ThenBy(t => t.transform.position.x)
             .ToList();
-        
+
         AnimationCurve curve = new AnimationCurve(
             new Keyframe(0f, 0f, 0f, 0f),
             new Keyframe(1f, 1f, 2f, 2f)
@@ -257,6 +262,7 @@ public class CoreBootstrap : MonoBehaviour
         int index = 0;
         float tileOffset = 0.003f;
         FirPositionAnimation lastAnimation = null;
+
         foreach (var tile in tilesToSpawn)
         {
             tile.RaycastDisableEditor();
@@ -278,12 +284,15 @@ public class CoreBootstrap : MonoBehaviour
             tile.gameObject.SetActive(true);
             //Debug.Log($"{startPosition.x:F5}, {startPosition.y:F5}, {startPosition.z:F5}");
         }
-        
+
         //release last pair
         if (tilesToSpawn.Count == 2
-            && tilesToSpawn[0].UpNeighbors.Contains(tilesToSpawn[1]))
+            && 
+            (tilesToSpawn[0].UpNeighbors.Contains(tilesToSpawn[1]) || tilesToSpawn[1].UpNeighbors.Contains(tilesToSpawn[0]))
+            )
         {
             tilesToSpawn[0].UpNeighbors = null;
+            tilesToSpawn[1].UpNeighbors = null;
             lastAnimation!.EndPosition = lastAnimation!.EndPosition + new Vector3(.836f, 0, 0);
         }
         

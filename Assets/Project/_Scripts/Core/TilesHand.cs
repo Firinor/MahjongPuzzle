@@ -91,7 +91,7 @@ public class TilesHand : MonoBehaviour
 
         TileInHandViewFrame firstOpen = Tiles.FirstOrDefault(t => !t.IsFull);
 
-        if (firstOpen is null)
+        if (firstOpen == null)
         {
             Debug.LogError("no empty space at TilesHand!");
             return;
@@ -186,7 +186,7 @@ public class TilesHand : MonoBehaviour
     private void OnDestroy()
     {
         LoseContinueButton.onClick.RemoveListener(UnlockHandFrame);
-        if(Tiles is null || Tiles.Count <= 0)
+        if(Tiles == null || Tiles.Count <= 0)
             return;
         Tiles[^1].Lock?.onClick.RemoveAllListeners();
         Tiles = null;

@@ -17,7 +17,7 @@ public abstract class SaveData
     public int MedalsCount
     {
         get {
-            if(LevelStars is null
+            if(LevelStars == null
                || LevelStars.Count == 0)
                 return 0;
 
@@ -31,7 +31,7 @@ public abstract class SaveData
     }
     public int MedalsCountByLevel(string levelID)
     {
-        if(LevelStars is null
+        if(LevelStars == null
            || LevelStars.Count == 0)
             return 0;
         

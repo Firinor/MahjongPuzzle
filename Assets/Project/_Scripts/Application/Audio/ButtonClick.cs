@@ -19,7 +19,7 @@ public class ButtonClick : MonoBehaviour
             yield break;
         }
 
-        if (button is null)
+        if (button == null)
             button = GetComponent<Button>();
         
         if (button != null)
@@ -30,7 +30,7 @@ public class ButtonClick : MonoBehaviour
 
     public void Initialize()
     {
-        if (button is null)
+        if (button == null)
         {
             button = GetComponent<Button>();
             button.onClick.AddListener(OnClickSound);

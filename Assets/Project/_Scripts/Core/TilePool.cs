@@ -41,19 +41,19 @@ public class TilePool : MonoBehaviour
         }
     }
 
-    public List<MajhongTileView> GetAll(bool isAddUnplayable = false)
+    public List<MajhongTileView> GetAll()
     {
         List<MajhongTileView> result = new();
         for (int i = 0; i < transform.childCount; i++)
         {
-            if(!isAddUnplayable 
-               && !transform.GetChild(i).GetComponent<MajhongTileView>().IsPlayable)
-                continue;
+            MajhongTileView someTile = transform.GetChild(i).GetComponent<MajhongTileView>();
             
+            if(!someTile.IsPlayable)
+                continue;
             if(!transform.GetChild(i).gameObject.activeSelf)
                 continue;
 
-            result.Add(transform.GetChild(i).GetComponent<MajhongTileView>());
+            result.Add(someTile);
         }
         return result;
     }

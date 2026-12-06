@@ -384,7 +384,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: bcd4d334cf25497e93da75e8886c49f6, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::FirYandexService.YandexInternADSTileHintEvent
-  timer: 120
+  timer: 1
   rulesManager: {fileID: 180524335}
 --- !u!114 &94897060
 MonoBehaviour:

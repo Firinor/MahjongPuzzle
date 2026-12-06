@@ -7,9 +7,7 @@ public static class DifficultyShuffle
     public static List<MajhongTileView> ShuffleEasy(List<MajhongTileView> listTiles)
     {
         List<MajhongTileView> result = new();
-        
         List<Sprite> tilesShuffled = GetShuffeledDatas(listTiles);
-        
         List<MajhongTileView> tilesToCheck = new(listTiles);
         
         //Decomposition
@@ -45,18 +43,25 @@ public static class DifficultyShuffle
             tile.Unselect();
             currentIndex++;
         }
-        
+        Debug.LogWarning("tilesLayer count " + tilesLayer.Count);
         //We check that the same last tiles do not lie on top of each other
         foreach (MajhongTileView tile in tilesLayer)
         {
+            Debug.LogWarning("tile " + tile.name);
             if (tile.UpNeighbors == null || tile.UpNeighbors.Count == 0)
                 continue;
             
+            Debug.LogWarning("UpNeighbors " + tile.UpNeighbors.Count);
             foreach (var upNeighbor in tile.UpNeighbors)
             {
+                if(upNeighbor == null)
+                    continue;
+                
                 if(upNeighbor.Sprite != tile.Sprite)
                     continue;
 
+                Debug.LogWarning("upNeighbor " + upNeighbor.name);
+                
                 int randomIndex = Random.Range(0, result.Count - tilesLayer.Count);
                 int lastIndex = result.FindIndex(t => t == tile);
                 Sprite first = result[lastIndex].Sprite;
@@ -66,7 +71,7 @@ public static class DifficultyShuffle
                 break;
             }
         }
-        
+        Debug.LogWarning("END");
         return result;
     }
     public static List<MajhongTileView> ShuffleNormal(List<MajhongTileView> listTiles)
@@ -121,7 +126,7 @@ public static class DifficultyShuffle
 
             randomTile1.gameObject.SetActive(false);
             randomTile1.IsPlayable = false;
-            if (randomTile2 is not null)
+            if (randomTile2 != null)
             {
                 randomTile2.gameObject.SetActive(false);
                 randomTile2.IsPlayable = false;

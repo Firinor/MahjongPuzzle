@@ -56,12 +56,9 @@ public class SolitareRules : Rules
 
         Manager.lastComboTime = DateTime.Now;
         int scores = Manager.defaultPoints + Manager.comboBonusPoints * Manager.comboCounter;
-            
-        Debug.LogWarning("start fly");
+        
         Manager.effects.FlyTiles(tile1, tile, scores, () =>
         {
-            Debug.LogWarning("end fly");
-            
             Manager.roundScores += scores;
             Manager.roundPlayerGold.text = "+" + Manager.roundScores;
             pool.Release(tile1);
